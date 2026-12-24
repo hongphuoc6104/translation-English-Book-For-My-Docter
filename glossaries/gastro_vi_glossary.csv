@@ -1,0 +1,352 @@
+source,target,tgt_lng
+esophagogastroduodenoscopy,nội soi thực quản – dạ dày – tá tràng (EGD),vi
+esophagoscopy,nội soi thực quản,vi
+colonoscopy,nội soi đại tràng,vi
+screening colonoscopy,nội soi đại tràng tầm soát,vi
+flexible sigmoidoscopy,nội soi đại tràng sigma ống mềm,vi
+rigid sigmoidoscopy,nội soi đại tràng sigma ống cứng,vi
+anoscopy,nội soi hậu môn,vi
+endoscopic retrograde cholangiopancreatography,nội soi mật tụy ngược dòng (ERCP),vi
+endoscopic retrograde cholangiopancreatoscopy,nội soi mật tụy ngược dòng (ERCP),vi
+endoscopic ultrasonography,siêu âm nội soi (EUS),vi
+endoscopic ultrasound,siêu âm nội soi (EUS),vi
+endoscopic mucosal resection,cắt niêm mạc qua nội soi (EMR),vi
+endoscopic submucosal dissection,cắt tách dưới niêm mạc qua nội soi (ESD),vi
+per-oral endoscopic myotomy,cắt cơ thực quản qua nội soi đường miệng (POEM),vi
+peroral endoscopic myotomy,cắt cơ thực quản qua nội soi đường miệng (POEM),vi
+gastric per-oral endoscopic myotomy,cắt cơ môn vị qua nội soi đường miệng (G-POEM),vi
+endoscopic eradication therapy,liệu pháp tiệt trừ qua nội soi (EET),vi
+push enteroscopy,nội soi ruột non đẩy,vi
+deep enteroscopy,nội soi ruột non sâu,vi
+balloon-assisted enteroscopy,nội soi ruột non có bóng hỗ trợ (BAE),vi
+video capsule endoscopy,nội soi viên nang,vi
+capsule endoscopy,nội soi viên nang,vi
+polypectomy,cắt polyp,vi
+colonic polypectomy,cắt polyp đại tràng,vi
+sphincterotomy,cắt cơ vòng,vi
+endoscopic sphincterotomy,cắt cơ vòng qua nội soi,vi
+sphincteroplasty,tạo hình cơ vòng,vi
+papillary dilation,nong nhú Vater,vi
+ampullectomy,cắt nhú Vater,vi
+pancreatobiliary stenting,đặt stent tụy – mật,vi
+stent placement,đặt stent,vi
+self-expandable metal stent,stent kim loại tự bung (SEMS),vi
+esophageal stent,stent thực quản,vi
+colonic stent,stent đại tràng,vi
+enteral stent,stent ruột non,vi
+duodenal stent,stent tá tràng,vi
+argon plasma coagulation,đông máu bằng plasma argon (APC),vi
+thermal ablation,đốt nhiệt,vi
+radiofrequency ablation,đốt sóng cao tần (RFA),vi
+cryoablation,đốt lạnh,vi
+cryotherapy,liệu pháp lạnh,vi
+spray cryotherapy,liệu pháp lạnh dạng xịt,vi
+Barrett's ablation,đốt nhiệt thực quản Barrett,vi
+tumor ablation,đốt u,vi
+variceal sclerotherapy,tiêm xơ giãn tĩnh mạch,vi
+band ligation,thắt vòng cao su,vi
+endoscopic variceal ligation,thắt giãn tĩnh mạch qua nội soi,vi
+ligation EMR,cắt niêm mạc qua nội soi bằng thắt vòng (ligation EMR),vi
+band ligation endoscopic mucosal resection,cắt niêm mạc qua nội soi bằng thắt vòng cao su (ligation EMR),vi
+cap EMR,cắt niêm mạc qua nội soi có nắp (cap EMR),vi
+balloon tamponade,chèn bóng cầm máu,vi
+endoscopic hemostasis,cầm máu qua nội soi,vi
+injection therapy,liệu pháp tiêm cầm máu,vi
+bipolar probe,đầu dò lưỡng cực,vi
+heater probe,đầu dò nhiệt,vi
+clips and loops,kẹp clip và vòng thắt,vi
+over-the-scope clip,kẹp clip qua đầu ống soi (OTSC),vi
+endoscopic suturing,khâu qua nội soi,vi
+endoscopic closure device,thiết bị đóng lỗ thủng qua nội soi,vi
+cyst gastrostomy,dẫn lưu nang tụy vào dạ dày,vi
+cystgastrostomy,dẫn lưu nang tụy vào dạ dày,vi
+percutaneous endoscopic gastrostomy,mở thông dạ dày ra da qua nội soi (PEG),vi
+percutaneous endoscopic jejunostomy,mở thông hỗng tràng ra da qua nội soi (PEJ),vi
+fine needle aspiration,chọc hút kim nhỏ (FNA),vi
+fine needle biopsy,sinh thiết kim nhỏ (FNB),vi
+cold forceps biopsy,sinh thiết kìm nguội,vi
+tissue sampling,lấy mẫu mô,vi
+pneumatic dilation,nong bằng bóng khí nén,vi
+bougie dilation,nong bằng que nong,vi
+Savary dilation,nong Savary,vi
+balloon dilation,nong bằng bóng,vi
+esophageal dilation,nong thực quản,vi
+esophageal stricture dilation,nong hẹp thực quản,vi
+chromoendoscopy,nội soi nhuộm màu,vi
+confocal endomicroscopy,nội soi vi thể đồng tiêu,vi
+optical coherence tomography,chụp cắt lớp kết quang học (OCT),vi
+magnification endoscopy,nội soi phóng đại,vi
+high-definition white light,ánh sáng trắng độ phân giải cao (HD),vi
+high-definition endoscope,ống nội soi độ phân giải cao,vi
+clear plastic cap,nắp nhựa trong suốt,vi
+clear distal attachment,nắp chụp đầu xa trong suốt,vi
+working channel,kênh thủ thuật,vi
+snare resection,cắt bằng thòng lọng (snare),vi
+snare,thòng lọng cắt (snare),vi
+snare tip coagulation,đốt cầm máu bằng đầu thòng lọng,vi
+crescent-shaped snare,thòng lọng hình lưỡi liềm,vi
+ligator,bộ thắt vòng,vi
+band-EMR kit,bộ dụng cụ cắt niêm mạc bằng thắt vòng (band-EMR),vi
+submucosal lifting,nâng lớp dưới niêm mạc,vi
+lifting solution,dung dịch nâng niêm mạc,vi
+injectate solution,dung dịch tiêm,vi
+injection needle,kim tiêm nội soi,vi
+piecemeal resection,cắt từng mảnh (piecemeal),vi
+en bloc resection,cắt nguyên khối (en bloc),vi
+negative margins,bờ diện cắt âm tính,vi
+negative deep and lateral margins,bờ diện cắt sâu và bên âm tính,vi
+abdominal paracentesis,chọc dò dịch màng bụng,vi
+percutaneous liver biopsy,sinh thiết gan qua da,vi
+esophageal manometry,đo áp lực thực quản,vi
+anorectal manometry,đo áp lực hậu môn – trực tràng,vi
+hydrogen breath test,xét nghiệm hơi thở hydro,vi
+bariatric endoscopy,nội soi điều trị béo phì,vi
+intragastric balloon,bóng đặt dạ dày,vi
+transoral outlet reduction,thu hẹp miệng nối qua đường miệng (TORe),vi
+colonic decompression,giải áp đại tràng,vi
+tattooing,đánh dấu xăm mực nội soi,vi
+gastrointestinal endoscopy,nội soi tiêu hóa,vi
+GI endoscopy,nội soi tiêu hóa (GI),vi
+endoscopy,nội soi,vi
+endoscopist,bác sĩ nội soi,vi
+interventional endoscopist,bác sĩ nội soi can thiệp,vi
+endoscope,ống nội soi,vi
+gastroscope,ống nội soi dạ dày,vi
+upper GI tract,đường tiêu hóa trên,vi
+lower endoscopy,nội soi tiêu hóa dưới,vi
+upper endoscopy,nội soi tiêu hóa trên,vi
+endoluminal cancer,ung thư trong lòng ống tiêu hóa,vi
+early esophageal malignancy,ung thư thực quản giai đoạn sớm,vi
+preprocedure assessment,đánh giá trước thủ thuật,vi
+pre-procedure assessment,đánh giá trước thủ thuật,vi
+preprocedure evaluation,đánh giá trước thủ thuật,vi
+quality indicator,chỉ số chất lượng,vi
+priority indicator,chỉ số ưu tiên,vi
+performance target,mục tiêu thực hiện,vi
+informed consent,giấy đồng ý tham gia thủ thuật,vi
+indication,chỉ định,vi
+indications,chỉ định,vi
+contraindication,chống chỉ định,vi
+contraindications,chống chỉ định,vi
+adverse events,biến cố bất lợi,vi
+complication,biến chứng,vi
+prophylactic antibiotics,kháng sinh dự phòng,vi
+sedation,an thần,vi
+analgesia,giảm đau,vi
+sedation plan,kế hoạch an thần,vi
+anesthesia,gây mê,vi
+endotracheal intubation,đặt nội khí quản,vi
+supportive ventilation,thông khí hỗ trợ,vi
+airway rescue,khai thông đường thở cấp cứu,vi
+oropharyngeal upper airway,đường thở trên hầu họng,vi
+oral airway,đường thở miệng,vi
+team pause,tạm dừng kiểm tra nhóm (time-out),vi
+credentialed,được cấp chứng chỉ hành nghề,vi
+minimally invasive,ít xâm lấn,vi
+bowel cleansing,làm sạch ruột,vi
+bowel prep,chuẩn bị ruột,vi
+fasting intervals,thời gian nhịn ăn trước thủ thuật,vi
+clear liquids,chất lỏng trong suốt,vi
+full liquids,chất lỏng hoàn toàn,vi
+gastroparesis,liệt dạ dày,vi
+upper gut obstruction,tắc đường tiêu hóa trên,vi
+postpolypectomy surveillance,theo dõi sau cắt polyp,vi
+postcancer resection surveillance,theo dõi sau cắt ung thư,vi
+average-risk patients,bệnh nhân nguy cơ trung bình,vi
+periprocedural,chu thủ thuật,vi
+periprocedural bleeding,chảy máu chu thủ thuật,vi
+periprocedural management,quản lý chu thủ thuật,vi
+learning curve,đường cong học tập,vi
+Mallampati Score,thang điểm Mallampati,vi
+soft palate,khẩu cái mềm,vi
+hard palate,khẩu cái cứng,vi
+fauces,eo họng,vi
+uvula,lưỡi gà,vi
+base of uvula,chân lưỡi gà,vi
+pillars,trụ amidan,vi
+cardiopulmonary risks,nguy cơ tim phổi,vi
+cardiorespiratory,tim phổi,vi
+angina,đau thắt ngực,vi
+dyspnea,khó thở,vi
+myocardial infarction,nhồi máu cơ tim (MI),vi
+stroke,đột quỵ,vi
+cerebrovascular accident,tai biến mạch máu não (CVA),vi
+transient ischemic attack,cơn thiếu máu não thoáng qua (TIA),vi
+congestive heart failure,suy tim sung huyết (CHF),vi
+decompensated heart failure,suy tim mất bù,vi
+nonsinus cardiac rhythm disorder,rối loạn nhịp tim không xoang,vi
+uncontrolled hypertension,tăng huyết áp không kiểm soát,vi
+hypertension,tăng huyết áp,vi
+systolic blood pressure,huyết áp tâm thu,vi
+severe chronic obstructive pulmonary disease,bệnh phổi tắc nghẽn mạn tính (COPD) nặng,vi
+active pneumonia,viêm phổi đang tiến triển,vi
+sleep apnea,ngưng thở khi ngủ,vi
+obesity,béo phì,vi
+renal failure,suy thận,vi
+abnormal renal function,chức năng thận bất thường,vi
+abnormal hepatic function,chức năng gan bất thường,vi
+dialysis,lọc máu,vi
+status post renal transplant,sau ghép thận,vi
+serum creatinine,creatinin huyết thanh,vi
+cirrhosis,xơ gan,vi
+total bilirubin,bilirubin toàn phần,vi
+upper limit of normal,giới hạn trên của bình thường (ULN),vi
+aspartate aminotransferase,AST,vi
+alanine aminotransferase,ALT,vi
+alkaline phosphatase,phosphatase kiềm (ALP),vi
+diabetes,đái tháo đường,vi
+vasodilation,giãn mạch,vi
+dehydration,mất nước,vi
+agitation,kích động,vi
+suppression of ventilation,ức chế thông khí,vi
+pulmonary compromise,suy giảm chức năng phổi,vi
+comorbidities,bệnh đồng mắc,vi
+systemic disease,bệnh toàn thân,vi
+moribund,hấp hối,vi
+antithrombotics,thuốc chống huyết khối,vi
+antithrombotic therapy,liệu pháp chống huyết khối,vi
+antithrombotic agents,thuốc chống huyết khối,vi
+anticoagulants,thuốc chống đông,vi
+anticoagulation,chống đông,vi
+systemic anticoagulation,chống đông toàn thân,vi
+antiplatelets,thuốc kháng kết tập tiểu cầu,vi
+antiplatelet agents,thuốc kháng kết tập tiểu cầu,vi
+dual antiplatelet therapy,liệu pháp kháng kết tập tiểu cầu kép (DAPT),vi
+direct-acting oral anticoagulant,thuốc chống đông đường uống tác dụng trực tiếp (DOAC),vi
+low-molecular-weight heparin,heparin trọng lượng phân tử thấp (LMWH),vi
+P2Y12 inhibitors,thuốc ức chế P2Y12,vi
+P2Y12 inhibitor,thuốc ức chế P2Y12,vi
+nonaspirin antiplatelet agent,thuốc kháng kết tập tiểu cầu không phải aspirin,vi
+nonsteroidal anti-inflammatory drugs,thuốc kháng viêm không steroid (NSAID),vi
+nonsteroidal anti-inflammatory agents,thuốc kháng viêm không steroid (NSAID),vi
+proton pump inhibitor,thuốc ức chế bơm proton (PPI),vi
+bridging,liệu pháp bắc cầu,vi
+subtherapeutic anticoagulation,chống đông dưới ngưỡng điều trị,vi
+hemostasis,cầm máu,vi
+vascular patency,sự thông thoáng mạch máu,vi
+bleeding risk,nguy cơ chảy máu,vi
+bleeding risk stratification,phân tầng nguy cơ chảy máu,vi
+hemorrhage risk,nguy cơ xuất huyết,vi
+thrombosis risk,nguy cơ huyết khối,vi
+thromboembolism,thuyên tắc huyết khối,vi
+thromboembolic risk,nguy cơ thuyên tắc huyết khối,vi
+cardioembolic event,biến cố thuyên tắc từ tim,vi
+intracardiac thrombus,huyết khối trong buồng tim,vi
+atrial fibrillation,rung nhĩ (AF),vi
+nonvalvular AF,rung nhĩ (AF) không do bệnh van tim,vi
+cardiac valvular replacements,thay van tim,vi
+mechanical cardiac valve,van tim cơ học,vi
+mechanical aortic valve replacement,thay van động mạch chủ cơ học (AVR),vi
+bileaflet mechanical aortic valve replacement,thay van động mạch chủ cơ học hai lá (AVR),vi
+mechanical mitral valve replacement,thay van hai lá cơ học,vi
+deep vein thrombosis,huyết khối tĩnh mạch sâu,vi
+venous thromboembolism,thuyên tắc huyết khối tĩnh mạch (VTE),vi
+cerebral artery thrombosis,huyết khối động mạch não,vi
+percutaneous coronary intervention,can thiệp mạch vành qua da (PCI),vi
+acute coronary syndromes,hội chứng vành cấp,vi
+vascular disease,bệnh mạch máu,vi
+coronary stents,stent mạch vành,vi
+coronary drug-eluting stents,stent mạch vành phủ thuốc,vi
+bare metal stents,stent kim loại trần,vi
+hypercoaguable state,tình trạng tăng đông,vi
+hypercoagulable state,tình trạng tăng đông,vi
+severe thrombophilia,tăng đông nặng,vi
+intracranial bleeding,xuất huyết nội sọ,vi
+major bleeding,chảy máu nặng,vi
+postpolypectomy bleeding,chảy máu sau cắt polyp,vi
+peptic ulcer bleeding,xuất huyết do loét dạ dày – tá tràng,vi
+coagulation parameters,thông số đông máu,vi
+international normalized ratio,chỉ số chuẩn hóa quốc tế (INR),vi
+prothrombin time,thời gian prothrombin (PT),vi
+activated partial thromboplastin time,thời gian thromboplastin từng phần hoạt hóa (aPTT),vi
+platelet counts,số lượng tiểu cầu,vi
+thrombocytopenia,giảm tiểu cầu,vi
+bleeding disorder,rối loạn đông máu,vi
+chronic liver disease,bệnh gan mạn tính,vi
+obstructive jaundice,vàng da tắc mật,vi
+malnutrition,suy dinh dưỡng,vi
+neutropenia,giảm bạch cầu trung tính,vi
+immunosuppression,suy giảm miễn dịch,vi
+bacteremia,nhiễm khuẩn huyết,vi
+infective endocarditis,viêm nội tâm mạc nhiễm khuẩn,vi
+bacterial endocarditis,viêm nội tâm mạc do vi khuẩn,vi
+Barrett esophagus,thực quản Barrett,vi
+dysplastic Barrett,thực quản Barrett có loạn sản,vi
+intramucosal adenocarcinoma,ung thư biểu mô tuyến trong niêm mạc,vi
+squamous cell carcinoma,ung thư biểu mô tế bào vảy,vi
+squamous cell cancer,ung thư biểu mô tế bào vảy,vi
+high-grade dysplasia,loạn sản độ cao,vi
+low-grade dysplasia,loạn sản độ thấp,vi
+dysplasia,loạn sản,vi
+neoplastic lesions,tổn thương tân sinh,vi
+premalignant,tiền ác tính,vi
+malignancy,ác tính,vi
+angiolymphatic invasion,xâm nhập mạch máu – bạch huyết,vi
+deeply invasive malignancy,ác tính xâm lấn sâu,vi
+staging,phân giai đoạn,vi
+TNM classification,phân loại TNM,vi
+lymph node,hạch bạch huyết,vi
+Paris classification,phân loại Paris,vi
+Paris system,hệ thống phân loại Paris,vi
+epithelium,biểu mô,vi
+basement membrane,màng đáy,vi
+lamina propria,lớp đệm,vi
+muscularis mucosa,cơ niêm,vi
+mucosa,niêm mạc,vi
+mucosal layer,lớp niêm mạc,vi
+submucosa,lớp dưới niêm mạc,vi
+shallow submucosa,lớp dưới niêm mạc nông,vi
+muscularis propria,lớp cơ riêng,vi
+serosa,thanh mạc,vi
+esophageal mucosa,niêm mạc thực quản,vi
+esophageal wall,thành thực quản,vi
+gastric mucosa,niêm mạc dạ dày,vi
+flat or sessile lesions,tổn thương phẳng hoặc không cuống,vi
+polypoid,dạng polyp,vi
+nonpolypoid,không phải dạng polyp,vi
+pedunculated,có cuống,vi
+subpedunculated,bán cuống,vi
+sessile,không cuống,vi
+protuberant,lồi,vi
+protruded,lồi,vi
+superficial elevated,nâng nhẹ bề mặt,vi
+slightly elevated,nâng nhẹ,vi
+flat depressed,phẳng lõm,vi
+slightly depressed,lõm nhẹ,vi
+ulcerated,loét,vi
+excavated,lõm sâu (loét),vi
+laterally spreading,lan rộng theo chiều ngang,vi
+pseudopolyp,giả polyp,vi
+polyp,polyp,vi
+stricture formation,hình thành hẹp,vi
+symptomatic stricture,hẹp có triệu chứng,vi
+esophageal stricture,hẹp thực quản,vi
+perforation,thủng,vi
+gastric perforation,thủng dạ dày,vi
+dysphagia,khó nuốt,vi
+odynophagia,nuốt đau,vi
+chest pain,đau ngực,vi
+abdominal pain,đau bụng,vi
+nausea,buồn nôn,vi
+bile leak,rò mật,vi
+biliary lithiasis,sỏi đường mật,vi
+biliary obstruction,tắc mật,vi
+sclerosing cholangitis,viêm đường mật xơ hóa,vi
+necrotizing pancreatitis,viêm tụy hoại tử,vi
+pancreatic cyst,nang tụy,vi
+achalasia,co thắt tâm vị,vi
+scar,sẹo,vi
+rectal NSAIDs,NSAID đặt trực tràng,vi
+liquid acetaminophen,acetaminophen dạng lỏng,vi
+viscous lidocaine,lidocaine dạng nhớt,vi
+topical steroids,steroid tại chỗ,vi
+Lugol iodine,dung dịch Lugol (i-ốt),vi
+methylene blue,xanh methylene,vi
+indigo carmine,indigo carmine,vi
+dilute epinephrine,epinephrine pha loãng,vi
+ultra high risk,nguy cơ cực cao,vi
+high risk,nguy cơ cao,vi
+low risk,nguy cơ thấp,vi
+CPT Codes,Mã CPT,vi
+Bibliography,Tài liệu tham khảo,vi
+References,Tài liệu tham khảo,vi

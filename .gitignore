@@ -1,0 +1,6 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+# Source book (copyrighted, large)
+Handbook_of_Gastroenterologic_Procedures*.pdf
