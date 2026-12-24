@@ -80,7 +80,7 @@ def extract_vi_chapter_title(job_dir: Path, ch_num: int, fallback_title: str) ->
             struct = json.loads(struct_path.read_text(encoding="utf-8"))
             h1_id = None
             for blk in struct.get("blocks", []):
-                if blk.get("role") == "h1" or blk.get("type") == "h1":
+                if blk.get("role") in ("chapter_title", "h1") or blk.get("type") in ("chapter_title", "h1"):
                     h1_id = blk.get("id")
                     if h1_id:
                         break
