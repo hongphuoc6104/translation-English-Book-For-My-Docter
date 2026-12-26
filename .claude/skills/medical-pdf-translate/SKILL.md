@@ -84,8 +84,11 @@ mpt view_figures  --book <id>
 mpt audit_figures --book <id>
 mpt check_output  --book <id>
 ```
-- `audit_source` compares the PDF with the extraction, every picture and word; it must print OK for every chapter. "source PDF cut off at
-  right edge" means the text is absent from the PDF itself: it is marked `[…]` in the output, never guessed. Tell the user.
+- `audit_source` compares the PDF with the extraction, every picture and word. Default extractor: it must print OK for every chapter.
+  `columns` books always print BAD, because running heads, publisher badges and split or joined figures count as differences: there, check
+  `lost_lines` in every `prepare_report.json` and that every numbered figure and table of the source is in the output.
+- "source PDF cut off at right edge" means the text is absent from the PDF itself: it is marked `[…]` in the output, never guessed. Tell the
+  user.
 - `view_figures` writes contact sheets of all translated figures to `jobs/<id>/figure_view/`: Read every sheet. `--find p0776,p1898` puts
   original and translation side by side; add `--render` to redraw after an override without building the PDF.
 - `audit_figures` lists numbers missing in translated figures. Most hits are OCR misreads: compare the two pictures before acting.
