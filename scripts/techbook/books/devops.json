@@ -1,0 +1,79 @@
+{
+ "id": "devops",
+ "title": "Fundamentals of DevOps and Software Delivery",
+ "title_vi": "Nền tảng DevOps và phân phối phần mềm",
+ "field": "DevOps, hạ tầng đám mây, phân phối phần mềm",
+ "first": 15,
+ "last": 534,
+ "softbox": true,
+ "codetext": true,
+ "top": 30,
+ "bottom": 612,
+ "glossary": [
+  "dev"
+ ],
+ "use_toc": true,
+ "skip": "^[ivxl\\d]+\\s*\\|\\s|\\|\\s*[ivxl\\d]+$",
+ "chapters": [
+  {
+   "page": 15,
+   "title": "Preface"
+  },
+  {
+   "page": 31,
+   "title": "How to Deploy Your App",
+   "no": "1"
+  },
+  {
+   "page": 67,
+   "title": "How to Manage Your Infrastructure as Code",
+   "no": "2"
+  },
+  {
+   "page": 111,
+   "title": "How to Manage Your Apps by Using Orchestration Tools",
+   "no": "3"
+  },
+  {
+   "page": 169,
+   "title": "How to Version, Build, and Test Your Code",
+   "no": "4"
+  },
+  {
+   "page": 205,
+   "title": "How to Set Up Continuous Integration and Continuous Delivery",
+   "no": "5"
+  },
+  {
+   "page": 257,
+   "title": "How to Work with Multiple Teams and Environments",
+   "no": "6"
+  },
+  {
+   "page": 303,
+   "title": "How to Set Up Networking",
+   "no": "7"
+  },
+  {
+   "page": 363,
+   "title": "How to Secure Communication and Storage",
+   "no": "8"
+  },
+  {
+   "page": 411,
+   "title": "How to Store Data",
+   "no": "9"
+  },
+  {
+   "page": 479,
+   "title": "How to Monitor Your Systems",
+   "no": "10"
+  },
+  {
+   "page": 523,
+   "title": "The Future of DevOps and Software Delivery",
+   "no": "11"
+  }
+ ],
+ "near": 110
+}

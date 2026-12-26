@@ -1,0 +1,107 @@
+{
+ "id": "llm",
+ "title": "Build a Large Language Model (From Scratch)",
+ "title_vi": "Tự xây mô hình ngôn ngữ lớn từ đầu",
+ "field": "học sâu, mô hình ngôn ngữ lớn, PyTorch",
+ "first": 13,
+ "last": 358,
+ "softbox": true,
+ "codetext": true,
+ "top": 50,
+ "bottom": 606,
+ "glossary": [
+  "ai",
+  "dev"
+ ],
+ "use_toc": true,
+ "chapters": [
+  {
+   "page": 13,
+   "title": "preface"
+  },
+  {
+   "page": 15,
+   "title": "acknowledgments"
+  },
+  {
+   "page": 17,
+   "title": "about this book"
+  },
+  {
+   "page": 21,
+   "title": "about the author"
+  },
+  {
+   "page": 22,
+   "title": "about the cover illustration"
+  },
+  {
+   "page": 23,
+   "title": "Understanding large language models",
+   "no": "1"
+  },
+  {
+   "page": 39,
+   "title": "Working with text data",
+   "no": "2"
+  },
+  {
+   "page": 72,
+   "title": "Coding attention mechanisms",
+   "no": "3"
+  },
+  {
+   "page": 114,
+   "title": "Implementing a GPT model from scratch to generate text",
+   "no": "4"
+  },
+  {
+   "page": 150,
+   "title": "Pretraining on unlabeled data",
+   "no": "5"
+  },
+  {
+   "page": 191,
+   "title": "Fine-tuning for classification",
+   "no": "6"
+  },
+  {
+   "page": 226,
+   "title": "Fine-tuning to follow instructions",
+   "no": "7"
+  },
+  {
+   "page": 273,
+   "title": "Introduction to PyTorch",
+   "no": "A",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 311,
+   "title": "References and further reading",
+   "no": "B",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 322,
+   "title": "Exercise solutions",
+   "no": "C",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 335,
+   "title": "Adding bells and whistles to the training loop",
+   "no": "D",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 344,
+   "title": "Parameter-efficient fine-tuning with LoRA",
+   "no": "E",
+   "label": "PHỤ LỤC"
+  }
+ ],
+ "anno_fonts": "Humanist",
+ "prose_fonts": "NewBaskerville|Franklin|Humanist|Courier",
+ "code_fonts": "^Courier(Std)?(-Bold|-Medium|-Oblique|-BoldOblique)?@(7\\.[5-9]|8|9)"
+}

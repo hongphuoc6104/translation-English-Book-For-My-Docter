@@ -1,0 +1,688 @@
+{
+ "title": "ERCP (Tái bản lần thứ 4, 2025)",
+ "title_vi": "ERCP (Tái bản lần thứ 4, 2025)",
+ "specialty": "Tiêu hóa – ERCP",
+ "pdf": "source_books/ERCP 4th Edition  ALGrawany 2025.pdf",
+ "total_pages": 761,
+ "glossaries": [
+  "glossaries/endosonography_vi_glossary.csv",
+  "glossaries/gastro_vi_glossary.csv",
+  "glossaries/hepatology_vi_glossary.csv"
+ ],
+ "extractor": "columns",
+ "profile": {},
+ "columns_cfg": {
+  "force_art": {
+   "73": [
+    [
+     18,
+     55,
+     575,
+     280
+    ]
+   ],
+   "118": [
+    [
+     62,
+     54,
+     535,
+     707
+    ]
+   ],
+   "119": [
+    [
+     42,
+     52,
+     555,
+     734
+    ]
+   ],
+   "120": [
+    [
+     54,
+     54,
+     550,
+     384
+    ]
+   ],
+   "697": [
+    [
+     125,
+     56,
+     492,
+     359
+    ]
+   ]
+  },
+  "content_y": [
+   48,
+   756
+  ],
+  "first_y": [
+   48,
+   745
+  ],
+  "title_bottom": 205,
+  "styles": [
+   [
+    "^Minion-Regular\\|(4[0-9]|3[0-9])",
+    "chapnum"
+   ],
+   [
+    "^Univers-Light\\|(2[0-9]|1[89])",
+    "title"
+   ],
+   [
+    "^Univers-CondensedOblique\\|13|^Univers-CondensedLightOblique\\|1[23]",
+    "author"
+   ],
+   [
+    "^Univers-(CondensedBold|Bold)[^|]*\\|12",
+    "h2"
+   ],
+   [
+    "^Univers-CondensedBold[^|]*\\|11",
+    "h3"
+   ],
+   [
+    "^Univers-(CondensedBold|Bold)[^|]*\\|10\\.0\\|ae2668",
+    "h4"
+   ],
+   [
+    "^Univers-Bold\\|10\\.0\\|ffffff",
+    "drop"
+   ],
+   [
+    "^Univers-(Extended|Bold)[^|]*\\|1[01]\\.0\\|ffffff",
+    "tabcap"
+   ],
+   [
+    "^Univers-CondensedBoldObl[^|]*\\|9\\.0",
+    "h4"
+   ],
+   [
+    "^Univers-Bold\\|8\\.5",
+    "boxhead"
+   ],
+   [
+    "^Minion-[^|]*\\|(9|10)\\.\\d",
+    "body"
+   ],
+   [
+    "^Minion-[^|]*\\|8",
+    "small"
+   ],
+   [
+    "^Univers-(Light|LightOblique|Bold|BoldOblique)\\|8\\.0",
+    "small"
+   ],
+   [
+    "^Univers-Condensed[^|]*\\|[78]",
+    "small"
+   ]
+  ],
+  "glyphs": [
+   {
+    "font": "Pi-Three",
+    "map": {
+     "": "~"
+    }
+   },
+   {
+    "font": "YorkChemistryPi",
+    "map": {
+     "h": "↑",
+     "g": "↓",
+     "n": "→"
+    }
+   },
+   {
+    "font": "MathematicalPi|MathPiOne",
+    "pages": [
+     158
+    ],
+    "map": {
+     "5": "=",
+     ".": ">",
+     ",": "<",
+     "1": "+",
+     "$": "≥",
+     "6": "±",
+     "3": "×",
+     "#": "≤",
+     "2": "−",
+     "m": "μ",
+     "b": "β",
+     "a": "α",
+     "0": "″",
+     "k": "κ",
+     "p": "π",
+     "l": "λ",
+     "t": "τ",
+     "u": "θ",
+     "": "≤",
+     "": "≥",
+     "": "=",
+     "": "ρ",
+     "": "φ",
+     "": "λ",
+     "": "τ",
+     "": "β",
+     "": "κ",
+     "\u001f": "≤",
+     "\u001e": ">",
+     "\u001d": "<",
+     "\u001c": "+",
+     "\u001b": "−"
+    }
+   },
+   {
+    "font": "MathematicalPi|MathPiOne",
+    "map": {
+     "5": "=",
+     ".": ">",
+     ",": "<",
+     "1": "+",
+     "$": "≥",
+     "6": "±",
+     "3": "×",
+     "#": "≤",
+     "2": "−",
+     "m": "μ",
+     "b": "β",
+     "a": "α",
+     "0": "″",
+     "k": "κ",
+     "p": "π",
+     "l": "λ",
+     "t": "τ",
+     "u": "θ",
+     "": "≤",
+     "": "≥",
+     "": "=",
+     "": "ρ",
+     "": "φ",
+     "": "λ",
+     "": "τ",
+     "": "β",
+     "": "κ",
+     "\u001f": "=",
+     "\u001e": "×"
+    }
+   }
+  ],
+  "split_y": {
+   "29": [
+    355
+   ]
+  },
+  "cap_regions": {
+   "551": {
+    "FIG. 41.1": [
+     180,
+     534,
+     460,
+     690
+    ]
+   },
+   "601": {
+    "FIG. 44.5": [
+     46,
+     541,
+     560,
+     728
+    ]
+   }
+  },
+  "fix_text": {
+   "29": [
+    [
+     "K E Y P O I N T S",
+     "KEY POINTS"
+    ]
+   ],
+   "108": [
+    [
+     "(CI = car-↓ diac output/body surface area) as a result of venous return (inferior ↑ ↑ vena cava obstruction), systemic vascular resistance ( sympathetic ↓ ↑ tone), and left ventricular compliance ( intrathoracic pressure)",
+     "(CI = cardiac output/body surface area) as a result of ↓ venous return (inferior vena cava obstruction), ↑ systemic vascular resistance (↑ sympathetic tone), and ↓ left ventricular compliance (↑ intrathoracic pressure)"
+    ]
+   ],
+   "396": [
+    [
+     "skinny upper scope or broncho-",
+     "skinny upper scope or bronchoscope through the cutaneous stoma; pediatric upper endoscope perorally"
+    ],
+    [
+     "<strong>scope through the cutaneous stoma; pediatric upper endoscope perorally.</strong> ",
+     ""
+    ]
+   ],
+   "523": [
+    [
+     "can mimic hilar cholangio-",
+     "can mimic hilar cholangiocarcinoma. <em>Gut Liver</em>. 2015;9:556–560."
+    ]
+   ]
+  }
+ },
+ "parts": [
+  [
+   21,
+   "Section I: General Topics"
+  ],
+  [
+   165,
+   "Section II: Techniques"
+  ],
+  [
+   442,
+   "Section III: Approach to Clinical Problems"
+  ]
+ ],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "ERCP—50 Years and Beyond",
+   "start_page": 21,
+   "end_page": 30,
+   "pages": 10
+  },
+  {
+   "chapter": 2,
+   "title": "The ERCP Room",
+   "start_page": 31,
+   "end_page": 38,
+   "pages": 8
+  },
+  {
+   "chapter": 3,
+   "title": "Radiologic Issues and Radiation Safety in ERCP",
+   "start_page": 39,
+   "end_page": 50,
+   "pages": 12
+  },
+  {
+   "chapter": 4,
+   "title": "Endoscopes, Guidewires, and Accessories",
+   "start_page": 51,
+   "end_page": 68,
+   "pages": 18
+  },
+  {
+   "chapter": 5,
+   "title": "Duodenoscope Reprocessing",
+   "start_page": 69,
+   "end_page": 77,
+   "pages": 9
+  },
+  {
+   "chapter": 6,
+   "title": "Environmental Implications of ERCP/Green Endoscopy",
+   "start_page": 78,
+   "end_page": 83,
+   "pages": 6
+  },
+  {
+   "chapter": 7,
+   "title": "Sedation in ERCP",
+   "start_page": 84,
+   "end_page": 92,
+   "pages": 9
+  },
+  {
+   "chapter": 8,
+   "title": "Indications for and Contraindications to ERCP",
+   "start_page": 93,
+   "end_page": 98,
+   "pages": 6
+  },
+  {
+   "chapter": 9,
+   "title": "Adverse Events of ERCP: Prediction, Prevention, and Management",
+   "start_page": 99,
+   "end_page": 113,
+   "pages": 15
+  },
+  {
+   "chapter": 10,
+   "title": "ERCP Training",
+   "start_page": 114,
+   "end_page": 125,
+   "pages": 12
+  },
+  {
+   "chapter": 11,
+   "title": "Preparation of the Patient for ERCP",
+   "start_page": 126,
+   "end_page": 134,
+   "pages": 9
+  },
+  {
+   "chapter": 12,
+   "title": "Principles of Electrosurgery",
+   "start_page": 135,
+   "end_page": 142,
+   "pages": 8
+  },
+  {
+   "chapter": 13,
+   "title": "Quality Issues and Measures in ERCP",
+   "start_page": 143,
+   "end_page": 150,
+   "pages": 8
+  },
+  {
+   "chapter": 14,
+   "title": "Medicolegal Issues in ERCP",
+   "start_page": 151,
+   "end_page": 164,
+   "pages": 14
+  },
+  {
+   "chapter": 15,
+   "title": "Cannulation of the Major Papilla and Access Sphincterotomy",
+   "start_page": 165,
+   "end_page": 181,
+   "pages": 17
+  },
+  {
+   "chapter": 16,
+   "title": "Biliary Sphincterotomy",
+   "start_page": 182,
+   "end_page": 196,
+   "pages": 15
+  },
+  {
+   "chapter": 17,
+   "title": "Balloon Dilation of the Native and Postsphincterotomy Papilla",
+   "start_page": 197,
+   "end_page": 211,
+   "pages": 15
+  },
+  {
+   "chapter": 18,
+   "title": "Stone Extraction",
+   "start_page": 212,
+   "end_page": 223,
+   "pages": 12
+  },
+  {
+   "chapter": 19,
+   "title": "Pancreatic Sphincterotomy",
+   "start_page": 224,
+   "end_page": 236,
+   "pages": 13
+  },
+  {
+   "chapter": 20,
+   "title": "Minor Papilla Cannulation and Sphincterotomy",
+   "start_page": 237,
+   "end_page": 252,
+   "pages": 16
+  },
+  {
+   "chapter": 21,
+   "title": "Plastic Pancreaticobiliary Stents and Nasopancreaticobiliary Tubes: Concepts and Insertion Techniques",
+   "start_page": 253,
+   "end_page": 264,
+   "pages": 12
+  },
+  {
+   "chapter": 22,
+   "title": "Biliary Metal Stent Insertion: Indications and Insertion Techniques",
+   "start_page": 265,
+   "end_page": 277,
+   "pages": 13
+  },
+  {
+   "chapter": 23,
+   "title": "Pancreaticobiliary Stent Retrieval",
+   "start_page": 278,
+   "end_page": 298,
+   "pages": 21
+  },
+  {
+   "chapter": 24,
+   "title": "Papillectomy/Ampullectomy",
+   "start_page": 299,
+   "end_page": 314,
+   "pages": 16
+  },
+  {
+   "chapter": 25,
+   "title": "Pancreatoscopy",
+   "start_page": 315,
+   "end_page": 322,
+   "pages": 8
+  },
+  {
+   "chapter": 26,
+   "title": "Cholangioscopy",
+   "start_page": 323,
+   "end_page": 335,
+   "pages": 13
+  },
+  {
+   "chapter": 27,
+   "title": "ERCP and EUS in Children",
+   "start_page": 336,
+   "end_page": 369,
+   "pages": 34
+  },
+  {
+   "chapter": 28,
+   "title": "ERCP in Pregnancy",
+   "start_page": 370,
+   "end_page": 378,
+   "pages": 9
+  },
+  {
+   "chapter": 29,
+   "title": "ERCP in Surgically Altered Anatomy",
+   "start_page": 379,
+   "end_page": 400,
+   "pages": 22
+  },
+  {
+   "chapter": 30,
+   "title": "Magnetic Biliary Anastomosis",
+   "start_page": 401,
+   "end_page": 413,
+   "pages": 13
+  },
+  {
+   "chapter": 31,
+   "title": "Endoscopic Ultrasonography–Guided Biliary Drainage",
+   "start_page": 414,
+   "end_page": 428,
+   "pages": 15
+  },
+  {
+   "chapter": 32,
+   "title": "Endoscopic Ultrasound and EUS-Guided Endotherapy",
+   "start_page": 429,
+   "end_page": 441,
+   "pages": 13
+  },
+  {
+   "chapter": 33,
+   "title": "Pancreaticobiliary Disorders: What Are the Roles of CT, MRCP, and EUS Relative to ERCP?",
+   "start_page": 442,
+   "end_page": 452,
+   "pages": 11
+  },
+  {
+   "chapter": 34,
+   "title": "Pancreas Divisum, Biliary Cysts, and Other Congenital Anomalies",
+   "start_page": 453,
+   "end_page": 465,
+   "pages": 13
+  },
+  {
+   "chapter": 35,
+   "title": "Dilated Bile Duct and Pneumobilia",
+   "start_page": 466,
+   "end_page": 475,
+   "pages": 10
+  },
+  {
+   "chapter": 36,
+   "title": "The Dilated Pancreatic Duct",
+   "start_page": 476,
+   "end_page": 489,
+   "pages": 14
+  },
+  {
+   "chapter": 37,
+   "title": "Ampullary Neoplasia",
+   "start_page": 490,
+   "end_page": 503,
+   "pages": 14
+  },
+  {
+   "chapter": 38,
+   "title": "Malignant Biliary Obstruction: Distal",
+   "start_page": 504,
+   "end_page": 521,
+   "pages": 18
+  },
+  {
+   "chapter": 39,
+   "title": "Malignant Biliary Obstruction of the Hilum and Proximal Bile Ducts",
+   "start_page": 522,
+   "end_page": 534,
+   "pages": 13
+  },
+  {
+   "chapter": 40,
+   "title": "Indeterminate Biliary Strictures",
+   "start_page": 535,
+   "end_page": 549,
+   "pages": 15
+  },
+  {
+   "chapter": 41,
+   "title": "Endoscopic Approaches to Concomitant Malignant Biliary Obstruction and Gastric Outlet Obstruction",
+   "start_page": 550,
+   "end_page": 572,
+   "pages": 23
+  },
+  {
+   "chapter": 42,
+   "title": "Benign Biliary Strictures",
+   "start_page": 573,
+   "end_page": 583,
+   "pages": 11
+  },
+  {
+   "chapter": 43,
+   "title": "Biliary Surgery Adverse Events, Including Liver Transplantation",
+   "start_page": 584,
+   "end_page": 597,
+   "pages": 14
+  },
+  {
+   "chapter": 44,
+   "title": "ERCP and EUS for Acute and Chronic Adverse Events of Pancreatic Surgery and Pancreatic Trauma",
+   "start_page": 598,
+   "end_page": 608,
+   "pages": 11
+  },
+  {
+   "chapter": 45,
+   "title": "Choledocholithiasis",
+   "start_page": 609,
+   "end_page": 619,
+   "pages": 11
+  },
+  {
+   "chapter": 46,
+   "title": "Pancreaticobiliary Pain and Suspected Sphincter of Oddi Dysfunction",
+   "start_page": 620,
+   "end_page": 631,
+   "pages": 12
+  },
+  {
+   "chapter": 47,
+   "title": "Sclerosing Cholangitis",
+   "start_page": 632,
+   "end_page": 641,
+   "pages": 10
+  },
+  {
+   "chapter": 48,
+   "title": "Tropical Parasitic Infestations",
+   "start_page": 642,
+   "end_page": 650,
+   "pages": 9
+  },
+  {
+   "chapter": 49,
+   "title": "Recurrent Pyogenic Cholangitis",
+   "start_page": 651,
+   "end_page": 664,
+   "pages": 14
+  },
+  {
+   "chapter": 50,
+   "title": "Cystic Lesions of the Pancreas to Include Ablation",
+   "start_page": 665,
+   "end_page": 673,
+   "pages": 9
+  },
+  {
+   "chapter": 51,
+   "title": "Unexplained Acute Pancreatitis and Acute Recurrent Pancreatitis",
+   "start_page": 674,
+   "end_page": 691,
+   "pages": 18
+  },
+  {
+   "chapter": 52,
+   "title": "Biliary Intervention in Acute Gallstone Pancreatitis",
+   "start_page": 692,
+   "end_page": 701,
+   "pages": 10
+  },
+  {
+   "chapter": 53,
+   "title": "Pancreatic Interventions in Acute Pancreatitis: Ascites, Fistulae, Leaks, and Other Disruptions",
+   "start_page": 702,
+   "end_page": 713,
+   "pages": 12
+  },
+  {
+   "chapter": 54,
+   "title": "Chronic Pancreatitis: Stones and Strictures",
+   "start_page": 714,
+   "end_page": 724,
+   "pages": 11
+  },
+  {
+   "chapter": 55,
+   "title": "Endoscopic Drainage of Pancreatic Pseudocysts, Abscesses, and Walled-Off Necrosis",
+   "start_page": 725,
+   "end_page": 738,
+   "pages": 14
+  }
+ ],
+ "front": {
+  "Lời nói đầu": [
+   13,
+   13
+  ],
+  "Lời cảm ơn": [
+   14,
+   14
+  ],
+  "Danh mục video": [
+   17,
+   20
+  ]
+ },
+ "index": [
+  739,
+  761
+ ],
+ "title_en": "ERCP, Fourth Edition"
+}

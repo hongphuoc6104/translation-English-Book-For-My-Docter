@@ -1,0 +1,343 @@
+{
+  "title": "Sherlock's Diseases of the Liver and Biliary System",
+  "title_vi": "Bệnh học Gan và Hệ Mật Sherlock (Tái bản lần thứ 14)",
+  "pdf": "~/Desktop/Sherlock's_Diseases_of_the_Liver_and_Biliary_System_2027_14th.pdf",
+  "total_pages": 2819,
+  "glossaries": [
+    "glossaries/hepatology_vi_glossary.csv",
+    "glossaries/gastro_vi_glossary.csv"
+  ],
+  "profile": {
+    "ocr_max_labels": 150
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Global Epidemiology and Burden of Liver Disease",
+      "start_page": 86,
+      "end_page": 109,
+      "pages": 24
+    },
+    {
+      "chapter": 2,
+      "title": "Anatomy and Function",
+      "start_page": 110,
+      "end_page": 170,
+      "pages": 61
+    },
+    {
+      "chapter": 3,
+      "title": "Liver Function in Health and Disease",
+      "start_page": 171,
+      "end_page": 235,
+      "pages": 65
+    },
+    {
+      "chapter": 4,
+      "title": "Jaundice and Cholestasis",
+      "start_page": 236,
+      "end_page": 258,
+      "pages": 23
+    },
+    {
+      "chapter": 5,
+      "title": "Biopsy of the Liver",
+      "start_page": 259,
+      "end_page": 299,
+      "pages": 41
+    },
+    {
+      "chapter": 6,
+      "title": "Haemostasis in Liver Disease",
+      "start_page": 300,
+      "end_page": 343,
+      "pages": 44
+    },
+    {
+      "chapter": 7,
+      "title": "Acute Liver Failure",
+      "start_page": 344,
+      "end_page": 413,
+      "pages": 70
+    },
+    {
+      "chapter": 8,
+      "title": "Hepatic Fibrogenesis",
+      "start_page": 414,
+      "end_page": 451,
+      "pages": 38
+    },
+    {
+      "chapter": 9,
+      "title": "Non‐invasive Assessment of Fibrosis and Cirrhosis",
+      "start_page": 452,
+      "end_page": 482,
+      "pages": 31
+    },
+    {
+      "chapter": 10,
+      "title": "Hepatic Cirrhosis and Portal Hypertension",
+      "start_page": 483,
+      "end_page": 531,
+      "pages": 49
+    },
+    {
+      "chapter": 11,
+      "title": "Ascites",
+      "start_page": 532,
+      "end_page": 612,
+      "pages": 81
+    },
+    {
+      "chapter": 12,
+      "title": "Hepatic Encephalopathy in Patients with Cirrhosis",
+      "start_page": 613,
+      "end_page": 702,
+      "pages": 90
+    },
+    {
+      "chapter": 13,
+      "title": "Varices and Variceal Haemorrhage",
+      "start_page": 703,
+      "end_page": 762,
+      "pages": 60
+    },
+    {
+      "chapter": 14,
+      "title": "Palliative Care and Symptom‐Based Management in Decompensated Cirrhosis",
+      "start_page": 763,
+      "end_page": 820,
+      "pages": 58
+    },
+    {
+      "chapter": 15,
+      "title": "Acute‐on‐Chronic Liver Failure and Critical Care Management of Cirrhosis",
+      "start_page": 821,
+      "end_page": 882,
+      "pages": 62
+    },
+    {
+      "chapter": 16,
+      "title": "Vascular Disorders of the Liver and Extrahepatic Portal Hypertension",
+      "start_page": 883,
+      "end_page": 971,
+      "pages": 89
+    },
+    {
+      "chapter": 17,
+      "title": "Gallstones and Benign Biliary Disease",
+      "start_page": 972,
+      "end_page": 1101,
+      "pages": 130
+    },
+    {
+      "chapter": 18,
+      "title": "Malignant Biliary Diseases",
+      "start_page": 1102,
+      "end_page": 1147,
+      "pages": 46
+    },
+    {
+      "chapter": 19,
+      "title": "Fibropolycystic Liver Diseases and Congenital Biliary Abnormalities",
+      "start_page": 1148,
+      "end_page": 1206,
+      "pages": 59
+    },
+    {
+      "chapter": 20,
+      "title": "Primary Biliary Cholangitis",
+      "start_page": 1207,
+      "end_page": 1258,
+      "pages": 52
+    },
+    {
+      "chapter": 21,
+      "title": "Primary and Secondary Sclerosing Cholangitis",
+      "start_page": 1259,
+      "end_page": 1324,
+      "pages": 66
+    },
+    {
+      "chapter": 22,
+      "title": "Autoimmune Hepatitis and Overlap Syndromes",
+      "start_page": 1325,
+      "end_page": 1407,
+      "pages": 83
+    },
+    {
+      "chapter": 23,
+      "title": "Enterically Transmitted Viral Hepatitis",
+      "start_page": 1408,
+      "end_page": 1436,
+      "pages": 29
+    },
+    {
+      "chapter": 24,
+      "title": "Hepatitis B",
+      "start_page": 1437,
+      "end_page": 1505,
+      "pages": 69
+    },
+    {
+      "chapter": 25,
+      "title": "Hepatitis D",
+      "start_page": 1506,
+      "end_page": 1540,
+      "pages": 35
+    },
+    {
+      "chapter": 26,
+      "title": "Hepatitis C",
+      "start_page": 1541,
+      "end_page": 1607,
+      "pages": 67
+    },
+    {
+      "chapter": 27,
+      "title": "Drug‐Induced Liver Injury",
+      "start_page": 1608,
+      "end_page": 1658,
+      "pages": 51
+    },
+    {
+      "chapter": 28,
+      "title": "Alcohol and the Liver",
+      "start_page": 1659,
+      "end_page": 1726,
+      "pages": 68
+    },
+    {
+      "chapter": 29,
+      "title": "Iron Overload States",
+      "start_page": 1727,
+      "end_page": 1763,
+      "pages": 37
+    },
+    {
+      "chapter": 30,
+      "title": "Wilson Disease",
+      "start_page": 1764,
+      "end_page": 1815,
+      "pages": 52
+    },
+    {
+      "chapter": 31,
+      "title": "Metabolic Dysfunction‐Associated Steatotic Liver Disease",
+      "start_page": 1816,
+      "end_page": 1875,
+      "pages": 60
+    },
+    {
+      "chapter": 32,
+      "title": "Nutrition and Chronic Liver Disease",
+      "start_page": 1876,
+      "end_page": 1916,
+      "pages": 41
+    },
+    {
+      "chapter": 33,
+      "title": "Pregnancy and Liver Conditions",
+      "start_page": 1917,
+      "end_page": 1946,
+      "pages": 30
+    },
+    {
+      "chapter": 34,
+      "title": "The Liver in the Neonate, Infancy, and Childhood",
+      "start_page": 1947,
+      "end_page": 2044,
+      "pages": 98
+    },
+    {
+      "chapter": 35,
+      "title": "Liver in Systemic Disease",
+      "start_page": 2045,
+      "end_page": 2148,
+      "pages": 104
+    },
+    {
+      "chapter": 36,
+      "title": "The Liver in Infections",
+      "start_page": 2149,
+      "end_page": 2264,
+      "pages": 116
+    },
+    {
+      "chapter": 37,
+      "title": "Imaging of the Liver and Diagnostic Approach of Space‐Occupying Lesions",
+      "start_page": 2265,
+      "end_page": 2294,
+      "pages": 30
+    },
+    {
+      "chapter": 38,
+      "title": "Benign Liver Tumours",
+      "start_page": 2295,
+      "end_page": 2343,
+      "pages": 49
+    },
+    {
+      "chapter": 39,
+      "title": "Primary Malignant Neoplasms of the Liver",
+      "start_page": 2344,
+      "end_page": 2385,
+      "pages": 42
+    },
+    {
+      "chapter": 40,
+      "title": "Hepatic Transplantation: Pretransplant Management",
+      "start_page": 2386,
+      "end_page": 2469,
+      "pages": 84
+    },
+    {
+      "chapter": 41,
+      "title": "Hepatic Transplantation: Posttransplant Management",
+      "start_page": 2470,
+      "end_page": 2559,
+      "pages": 90
+    }
+  ],
+  "extras": {
+    "cover": 1,
+    "contents": [
+      2,
+      59
+    ],
+    "title": [
+      60,
+      61
+    ],
+    "copyright": [
+      62,
+      63
+    ],
+    "contributors": [
+      64,
+      78
+    ],
+    "prefaces": [
+      [
+        79,
+        81
+      ],
+      [
+        82,
+        84
+      ],
+      [
+        85,
+        85
+      ]
+    ],
+    "index": [
+      2560,
+      2818
+    ],
+    "end": [
+      2819,
+      2819
+    ]
+  }
+}

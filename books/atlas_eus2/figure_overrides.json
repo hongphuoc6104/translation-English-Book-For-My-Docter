@@ -1,0 +1,19 @@
+{
+ "fig_0026_008.png": {
+  "set": {
+   "Right lobe": "Nang",
+   "thyroid": "thùy phải"
+  },
+  "add": [
+   {
+    "vi": "tuyến giáp",
+    "bbox": [
+     512,
+     250,
+     592,
+     288
+    ]
+   }
+  ]
+ }
+}

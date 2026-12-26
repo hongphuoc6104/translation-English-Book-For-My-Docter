@@ -1,0 +1,406 @@
+{
+  "title": "Handbook of Gastroenterologic Procedures, 5th Edition",
+  "title_vi": "Cẩm nang Thủ thuật Tiêu hóa (Tái bản lần thứ 5)",
+  "pdf": "Handbook_of_Gastroenterologic_Procedures,_5th_Edition_2021_ALGRAWANY.pdf",
+  "total_pages": 587,
+  "glossaries": [
+    "glossaries/gastro_vi_glossary.csv"
+  ],
+  "profile": {
+    "ocr_max_labels": 40
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Pre-procedure Assessment of Patients Undergoing Gastrointestinal Procedures",
+      "start_page": 18,
+      "end_page": 28,
+      "pages": 11
+    },
+    {
+      "chapter": 2,
+      "title": "Analgesia and Sedation",
+      "start_page": 29,
+      "end_page": 33,
+      "pages": 5
+    },
+    {
+      "chapter": 3,
+      "title": "Bowel Preps",
+      "start_page": 34,
+      "end_page": 37,
+      "pages": 4
+    },
+    {
+      "chapter": 4,
+      "title": "Management of Anticoagulation and Antithrombotics",
+      "start_page": 38,
+      "end_page": 46,
+      "pages": 9
+    },
+    {
+      "chapter": 5,
+      "title": "Esophagogastroduodenoscopy",
+      "start_page": 48,
+      "end_page": 56,
+      "pages": 9
+    },
+    {
+      "chapter": 6,
+      "title": "Dilation of the Esophagus: Wire-guided Bougie (Savary, American) and Balloon Dilators",
+      "start_page": 57,
+      "end_page": 64,
+      "pages": 8
+    },
+    {
+      "chapter": 7,
+      "title": "Feeding Tubes (Nasogastric, Nasoduodenal, and Nasojejunal)",
+      "start_page": 65,
+      "end_page": 77,
+      "pages": 13
+    },
+    {
+      "chapter": 8,
+      "title": "Percutaneous Endoscopic Gastrostomy (PEG), Percutaneous Endoscopic Gastrostomy and Jejunostomy (PEGJ), and Direct Percutaneous Endoscopic Jejunostomy (DPEJ)",
+      "start_page": 78,
+      "end_page": 89,
+      "pages": 12
+    },
+    {
+      "chapter": 9,
+      "title": "Ablation Therapy for Barrett Esophagus",
+      "start_page": 90,
+      "end_page": 101,
+      "pages": 12
+    },
+    {
+      "chapter": 10,
+      "title": "Endoscopic Mucosal Resection of Esophageal Lesions",
+      "start_page": 102,
+      "end_page": 111,
+      "pages": 10
+    },
+    {
+      "chapter": 11,
+      "title": "Endoscopic Management of Foreign Bodies of the Upper Gastrointestinal Tract",
+      "start_page": 112,
+      "end_page": 120,
+      "pages": 9
+    },
+    {
+      "chapter": 12,
+      "title": "Pneumatic Dilation for Achalasia",
+      "start_page": 121,
+      "end_page": 126,
+      "pages": 6
+    },
+    {
+      "chapter": 13,
+      "title": "Placement of Esophageal Self-Expandable Metal Stents",
+      "start_page": 127,
+      "end_page": 132,
+      "pages": 6
+    },
+    {
+      "chapter": 14,
+      "title": "Push Enteroscopy",
+      "start_page": 134,
+      "end_page": 141,
+      "pages": 8
+    },
+    {
+      "chapter": 15,
+      "title": "Deep Enteroscopy",
+      "start_page": 142,
+      "end_page": 152,
+      "pages": 11
+    },
+    {
+      "chapter": 16,
+      "title": "Placement of Enteral Self-Expandable Metal Stents",
+      "start_page": 153,
+      "end_page": 162,
+      "pages": 10
+    },
+    {
+      "chapter": 17,
+      "title": "Endoscopic Mucosal Resection of Duodenal Lesions",
+      "start_page": 163,
+      "end_page": 173,
+      "pages": 11
+    },
+    {
+      "chapter": 18,
+      "title": "Capsule Endoscopy",
+      "start_page": 174,
+      "end_page": 180,
+      "pages": 7
+    },
+    {
+      "chapter": 19,
+      "title": "Basic Colonoscopy",
+      "start_page": 182,
+      "end_page": 191,
+      "pages": 10
+    },
+    {
+      "chapter": 20,
+      "title": "Anoscopy and Rigid Sigmoidoscopy",
+      "start_page": 192,
+      "end_page": 199,
+      "pages": 8
+    },
+    {
+      "chapter": 21,
+      "title": "The Role of Endoscopy in the Management of Hemorrhoids",
+      "start_page": 200,
+      "end_page": 212,
+      "pages": 13
+    },
+    {
+      "chapter": 22,
+      "title": "Polypectomy, Endoscopic Mucosal Resection, and Tattooing in the Colon",
+      "start_page": 213,
+      "end_page": 223,
+      "pages": 11
+    },
+    {
+      "chapter": 23,
+      "title": "Colonic Decompression",
+      "start_page": 224,
+      "end_page": 231,
+      "pages": 8
+    },
+    {
+      "chapter": 24,
+      "title": "Placement of Colonic Self-Expandable Metal Stents",
+      "start_page": 232,
+      "end_page": 237,
+      "pages": 6
+    },
+    {
+      "chapter": 25,
+      "title": "Basics of ERCP",
+      "start_page": 239,
+      "end_page": 253,
+      "pages": 15
+    },
+    {
+      "chapter": 26,
+      "title": "Endoscopic Sphincterotomy",
+      "start_page": 254,
+      "end_page": 262,
+      "pages": 9
+    },
+    {
+      "chapter": 27,
+      "title": "Management of Biliary Lithiasis",
+      "start_page": 263,
+      "end_page": 270,
+      "pages": 8
+    },
+    {
+      "chapter": 28,
+      "title": "Management of Biliary and Pancreatic Ductal Obstruction: Endoprosthesis and Nasobiliary/Nasopancreatic Drain Placement",
+      "start_page": 271,
+      "end_page": 281,
+      "pages": 11
+    },
+    {
+      "chapter": 29,
+      "title": "Basics of Endoscopic Ultrasound",
+      "start_page": 283,
+      "end_page": 290,
+      "pages": 8
+    },
+    {
+      "chapter": 30,
+      "title": "Endoscopic Ultrasound-Guided Fine Needle Aspiration and Biopsy",
+      "start_page": 291,
+      "end_page": 305,
+      "pages": 15
+    },
+    {
+      "chapter": 31,
+      "title": "Endoscopic Ultrasound-Guided Liver Biopsy",
+      "start_page": 306,
+      "end_page": 316,
+      "pages": 11
+    },
+    {
+      "chapter": 32,
+      "title": "EUS-Guided Drainage of Pancreatic Collections and Necrosectomy",
+      "start_page": 317,
+      "end_page": 324,
+      "pages": 8
+    },
+    {
+      "chapter": 33,
+      "title": "EUS-Guided Biliary Drainage",
+      "start_page": 325,
+      "end_page": 339,
+      "pages": 15
+    },
+    {
+      "chapter": 34,
+      "title": "EUS-Guided Pancreatic Duct Drainage",
+      "start_page": 340,
+      "end_page": 349,
+      "pages": 10
+    },
+    {
+      "chapter": 35,
+      "title": "Injection Therapy for Hemostasis",
+      "start_page": 351,
+      "end_page": 356,
+      "pages": 6
+    },
+    {
+      "chapter": 36,
+      "title": "Bipolar Probe, Heater Probe, and Argon Plasma Coagulation",
+      "start_page": 357,
+      "end_page": 364,
+      "pages": 8
+    },
+    {
+      "chapter": 37,
+      "title": "Clips and Loops",
+      "start_page": 365,
+      "end_page": 371,
+      "pages": 7
+    },
+    {
+      "chapter": 38,
+      "title": "Injection Therapy of Esophageal and Gastric Varices",
+      "start_page": 372,
+      "end_page": 380,
+      "pages": 9
+    },
+    {
+      "chapter": 39,
+      "title": "Endoscopic Variceal Ligation",
+      "start_page": 381,
+      "end_page": 389,
+      "pages": 9
+    },
+    {
+      "chapter": 40,
+      "title": "Balloon Tamponade",
+      "start_page": 390,
+      "end_page": 396,
+      "pages": 7
+    },
+    {
+      "chapter": 41,
+      "title": "Intragastric Balloon Placement for Weight Loss",
+      "start_page": 398,
+      "end_page": 411,
+      "pages": 14
+    },
+    {
+      "chapter": 42,
+      "title": "Endoscopic Suturing",
+      "start_page": 412,
+      "end_page": 423,
+      "pages": 12
+    },
+    {
+      "chapter": 43,
+      "title": "Transoral Outlet Reduction (TORe)",
+      "start_page": 424,
+      "end_page": 431,
+      "pages": 8
+    },
+    {
+      "chapter": 44,
+      "title": "Endoscopic Management of Postsurgical Adverse Events",
+      "start_page": 432,
+      "end_page": 444,
+      "pages": 13
+    },
+    {
+      "chapter": 45,
+      "title": "Esophageal Endoscopic Submucosal Dissection",
+      "start_page": 446,
+      "end_page": 454,
+      "pages": 9
+    },
+    {
+      "chapter": 46,
+      "title": "Gastric Endoscopic Submucosal Dissection",
+      "start_page": 455,
+      "end_page": 465,
+      "pages": 11
+    },
+    {
+      "chapter": 47,
+      "title": "Colon Endoscopic Submucosal Dissection",
+      "start_page": 466,
+      "end_page": 476,
+      "pages": 11
+    },
+    {
+      "chapter": 48,
+      "title": "Esophageal Peroral Endoscopic Myotomy",
+      "start_page": 477,
+      "end_page": 485,
+      "pages": 9
+    },
+    {
+      "chapter": 49,
+      "title": "Gastric Per-Oral Endoscopic Myotomy",
+      "start_page": 486,
+      "end_page": 495,
+      "pages": 10
+    },
+    {
+      "chapter": 50,
+      "title": "Abdominal Paracentesis",
+      "start_page": 497,
+      "end_page": 503,
+      "pages": 7
+    },
+    {
+      "chapter": 51,
+      "title": "Percutaneous Liver Biopsy",
+      "start_page": 504,
+      "end_page": 508,
+      "pages": 5
+    },
+    {
+      "chapter": 52,
+      "title": "Esophageal Manometry",
+      "start_page": 510,
+      "end_page": 519,
+      "pages": 10
+    },
+    {
+      "chapter": 53,
+      "title": "Ambulatory 24-Hour Esophageal pH Monitoring",
+      "start_page": 520,
+      "end_page": 526,
+      "pages": 7
+    },
+    {
+      "chapter": 54,
+      "title": "Small Bowel Motility Testing: Manometry and Scintigraphy",
+      "start_page": 527,
+      "end_page": 538,
+      "pages": 12
+    },
+    {
+      "chapter": 55,
+      "title": "Anorectal Manometry and Biofeedback",
+      "start_page": 539,
+      "end_page": 547,
+      "pages": 9
+    },
+    {
+      "chapter": 56,
+      "title": "Hydrogen Breath Tests for Diagnosis of Carbohydrate Malabsorption and Small Intestinal Bacterial Overgrowth",
+      "start_page": 548,
+      "end_page": 558,
+      "pages": 11
+    }
+  ]
+}

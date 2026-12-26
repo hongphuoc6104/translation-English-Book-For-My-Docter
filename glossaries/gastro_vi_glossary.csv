@@ -51,7 +51,7 @@ band ligation endoscopic mucosal resection,cắt niêm mạc qua nội soi bằn
 cap EMR,cắt niêm mạc qua nội soi có nắp (cap EMR),vi
 balloon tamponade,chèn bóng cầm máu,vi
 endoscopic hemostasis,cầm máu qua nội soi,vi
-injection therapy,liệu pháp tiêm cầm máu,vi
+injection therapy,liệu pháp tiêm,vi
 bipolar probe,đầu dò lưỡng cực,vi
 heater probe,đầu dò nhiệt,vi
 clips and loops,kẹp clip và vòng thắt,vi
@@ -141,7 +141,7 @@ airway rescue,khai thông đường thở cấp cứu,vi
 oropharyngeal upper airway,đường thở trên hầu họng,vi
 oral airway,đường thở miệng,vi
 team pause,tạm dừng kiểm tra nhóm (time-out),vi
-credentialed,được cấp chứng chỉ hành nghề,vi
+credentialed,được công nhận năng lực hành nghề,vi
 minimally invasive,ít xâm lấn,vi
 bowel cleansing,làm sạch ruột,vi
 bowel prep,chuẩn bị ruột,vi
@@ -266,8 +266,8 @@ chronic liver disease,bệnh gan mạn tính,vi
 obstructive jaundice,vàng da tắc mật,vi
 malnutrition,suy dinh dưỡng,vi
 neutropenia,giảm bạch cầu trung tính,vi
-immunosuppression,suy giảm miễn dịch,vi
-bacteremia,nhiễm khuẩn huyết,vi
+immunosuppression,ức chế miễn dịch,vi
+bacteremia,vãng khuẩn huyết,vi
 infective endocarditis,viêm nội tâm mạc nhiễm khuẩn,vi
 bacterial endocarditis,viêm nội tâm mạc do vi khuẩn,vi
 Barrett esophagus,thực quản Barrett,vi
@@ -365,7 +365,7 @@ deep sedation,an thần sâu,vi
 general anesthesia,gây mê toàn thân,vi
 monitored anesthesia care,chăm sóc gây mê có theo dõi (MAC),vi
 airway obstruction,tắc nghẽn đường thở,vi
-respiratory depression,suy hô hấp,vi
+respiratory depression,ức chế hô hấp,vi
 pulmonary aspiration,hít sặc vào phổi,vi
 oversedation,an thần quá mức,vi
 resedation,an thần trở lại,vi
@@ -547,7 +547,6 @@ peritoneal reflection,nếp phúc mạc,vi
 hemorrhoids,trĩ,vi
 internal hemorrhoids,trĩ nội,vi
 external hemorrhoids,trĩ ngoại,vi
-dentate line,đường lược,vi
 hemorrhoidal cushion,đệm trĩ,vi
 anoscope,ống soi hậu môn,vi
 infrared coagulation,quang đông hồng ngoại,vi
@@ -617,3 +616,7 @@ pusher catheter,catheter đẩy,vi
 extracorporeal shock-wave lithotripsy,tán sỏi ngoài cơ thể bằng sóng xung kích (ESWL),vi
 pancreaticobiliary septum,vách mật tụy,vi
 walled-off pancreatic necrosis,hoại tử tụy có vách,vi
+subclinical,dưới lâm sàng,vi
+acinar cell carcinoma,ung thư biểu mô tế bào nang tuyến,vi
+acinar carcinoma,ung thư biểu mô tế bào nang tuyến,vi
+acinar cell,tế bào nang tuyến,vi

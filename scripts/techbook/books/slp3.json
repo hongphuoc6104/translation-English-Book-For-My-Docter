@@ -1,0 +1,57 @@
+{
+ "title": "Speech and Language Processing (3rd ed.)",
+ "title_vi": "Xử lý ngôn ngữ và tiếng nói",
+ "field": "xử lý ngôn ngữ tự nhiên (NLP), học máy, mô hình ngôn ngữ lớn và xử lý tiếng nói",
+ "first": 9,
+ "last": 606,
+ "top": 100,
+ "bottom": 760,
+ "notes": true,
+ "note_color": 255,
+ "h2_names": [
+  "Historical Notes",
+  "Exercises"
+ ],
+ "glossary": [
+  "ai"
+ ],
+ "id": "slp3",
+ "front": [
+  [
+   1,
+   8
+  ]
+ ],
+ "back": [
+  [
+   607,
+   646,
+   "Tài liệu tham khảo và chỉ mục (nguyên bản)"
+  ]
+ ],
+ "parts": [
+  {
+   "page": 9,
+   "title": "Large Language Models",
+   "label": "PHẦN",
+   "no": "I",
+   "skip_crops": true
+  },
+  {
+   "page": 233,
+   "title": "Advanced LLM Topics and Tools",
+   "label": "PHẦN",
+   "no": "II",
+   "skip_crops": true
+  },
+  {
+   "page": 405,
+   "title": "Annotating Linguistic Structure",
+   "label": "PHẦN",
+   "no": "III",
+   "skip_crops": true
+  }
+ ],
+ "chapter_rule": true,
+ "prose_fonts": "Nimbus|^CM|^tx|MSAM|vect"
+}

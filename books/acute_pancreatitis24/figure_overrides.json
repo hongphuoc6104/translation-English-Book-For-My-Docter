@@ -1,0 +1,145 @@
+{
+ "fig_0088_002.png": {
+  "drop": [
+   "mild",
+   "pancreatitis"
+  ],
+  "add": [
+   {
+    "vi": "viêm tụy nhẹ",
+    "bbox": [
+     128,
+     211,
+     284,
+     233
+    ],
+    "lines": 1
+   },
+   {
+    "vi": "viêm tụy cấp",
+    "bbox": [
+     50,
+     488,
+     76,
+     599
+    ],
+    "lines": 1,
+    "vert": true
+   },
+   {
+    "vi": "viêm tụy cấp",
+    "bbox": [
+     678,
+     491,
+     704,
+     600
+    ],
+    "lines": 1,
+    "vert": true
+   }
+  ]
+ },
+ "fig_0096_001.png": {
+  "drop": [
+   "Proinflammatory,",
+   "mediator synthesis",
+   "APetiology"
+  ],
+  "set": {
+   "Impaired": {
+    "vi": "Suy giảm | tự thực",
+    "bbox": [
+     377,
+     227,
+     445,
+     255
+    ],
+    "lines": 2
+   },
+   "Membrane depolarization, Cytochrome C | +ATP": {
+    "vi": "Khử cực màng, | cytochrome C, | ↓ATP",
+    "bbox": [
+     288,
+     498,
+     379,
+     556
+    ],
+    "lines": 4
+   },
+   "Inhibitod Gx.LV": "Ức chế Cx.I,V"
+  },
+  "add": [
+   {
+    "vi": "Tổng hợp chất trung | gian tiền viêm",
+    "bbox": [
+     357,
+     400,
+     469,
+     430
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Nguyên nhân AP, | vd. ↑CCK",
+    "bbox": [
+     387,
+     621,
+     455,
+     649
+    ],
+    "lines": 2
+   }
+  ]
+ },
+ "fig_0235_001.png": {
+  "drop": [
+   "Intrathoracic pressure"
+  ],
+  "add": [
+   {
+    "vi": "Áp lực trong",
+    "bbox": [
+     588,
+     476,
+     745,
+     507
+    ],
+    "lines": 1
+   },
+   {
+    "vi": "lồng ngực",
+    "bbox": [
+     588,
+     508,
+     690,
+     538
+    ],
+    "lines": 1
+   }
+  ]
+ },
+ "fig_0240_002.png": {
+  "set": {
+   "waterl": {
+    "vi": "nước",
+    "bbox": [
+     709,
+     220,
+     768,
+     249
+    ],
+    "lines": 1
+   },
+   "fwaterwaste": {
+    "vi": "thất thoát nước",
+    "bbox": [
+     921,
+     232,
+     1054,
+     262
+    ],
+    "lines": 1
+   }
+  }
+ }
+}

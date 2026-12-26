@@ -1,0 +1,111 @@
+{
+ "id": "reason",
+ "title": "Build a Reasoning Model (From Scratch)",
+ "title_vi": "Tự xây mô hình suy luận từ đầu",
+ "field": "mô hình suy luận, mô hình ngôn ngữ lớn, PyTorch",
+ "first": 3,
+ "last": 527,
+ "softbox": true,
+ "codetext": true,
+ "top": 45,
+ "bottom": 580,
+ "skip": "Manning Publications|Licensed to",
+ "glossary": [
+  "ai",
+  "dev"
+ ],
+ "use_toc": true,
+ "mono_fonts": "Type3|Courier",
+ "chapters": [
+  {
+   "page": 3,
+   "title": "welcome"
+  },
+  {
+   "page": 4,
+   "title": "brief contents"
+  },
+  {
+   "page": 5,
+   "title": "Understanding reasoning models",
+   "no": "1"
+  },
+  {
+   "page": 25,
+   "title": "Generating text with a pre-trained LLM",
+   "no": "2"
+  },
+  {
+   "page": 75,
+   "title": "Evaluating reasoning models",
+   "no": "3"
+  },
+  {
+   "page": 128,
+   "title": "Improving reasoning with inference-time scaling",
+   "no": "4"
+  },
+  {
+   "page": 185,
+   "title": "Inference-time scaling via self-refinement",
+   "no": "5"
+  },
+  {
+   "page": 239,
+   "title": "Training reasoning models with reinforcement learning",
+   "no": "6"
+  },
+  {
+   "page": 298,
+   "title": "Improving GRPO for reinforcement learning",
+   "no": "7"
+  },
+  {
+   "page": 350,
+   "title": "Distilling reasoning models for efficient reasoning",
+   "no": "8"
+  },
+  {
+   "page": 397,
+   "title": "References and further reading",
+   "no": "A",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 406,
+   "title": "Exercise solutions",
+   "no": "B",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 436,
+   "title": "Qwen3 LLM source code",
+   "no": "C",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 465,
+   "title": "Using larger LLMs",
+   "no": "D",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 473,
+   "title": "Batching and throughput-oriented execution",
+   "no": "E",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 489,
+   "title": "Common approaches to model evaluation",
+   "no": "F",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 515,
+   "title": "Building a chat interface",
+   "no": "G",
+   "label": "PHỤ LỤC"
+  }
+ ]
+}

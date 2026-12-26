@@ -1,0 +1,23 @@
+{
+ "field": "xử lý ngôn ngữ tự nhiên (NLP), học máy, mô hình ngôn ngữ lớn và xử lý tiếng nói",
+ "top": 100,
+ "bottom": 760,
+ "notes": true,
+ "note_color": 255,
+ "prose_fonts": "Nimbus|^CM|^tx|MSAM|vect",
+ "glossary": [
+  "ai"
+ ],
+ "h2_names": [
+  "Historical Notes",
+  "Exercises"
+ ],
+ "chapter_rule": true,
+ "id": "appd",
+ "title": "Spelling Correction and the Noisy Channel (SLP3, Appendix D)",
+ "title_vi": "Phụ lục D: Sửa lỗi chính tả và kênh nhiễu",
+ "first": 1,
+ "last": 14,
+ "subdown": 0.8,
+ "label": "PHỤ LỤC"
+}

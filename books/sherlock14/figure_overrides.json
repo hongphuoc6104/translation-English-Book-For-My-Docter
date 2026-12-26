@@ -1,0 +1,746 @@
+{
+ "img_p1898_x29798.jpeg": {
+  "drop": [
+   "TotalBodyWaterSoft LeanMass",
+   "Balanced | Balanced",
+   "Balanced",
+   "Slightly | Unbalanced | Slightly | Unbalanced | Slightly | Unbalanced",
+   "Extremely | Unbalanced | Extremely | Unbalanced | Extremely | Unbalanced",
+   "WeightControl- TargetWeight | Weight Control | FatControl | Muscle Control"
+  ],
+  "set": {
+   "RecentTotal": "RecentTotal",
+   "Basedonidealweight": {
+    "vi": "Theo cân nặng lý tưởng",
+    "bbox": [
+     460,
+     942,
+     614,
+     968
+    ]
+   },
+   "Basedoncurrentweight": {
+    "vi": "Theo cân nặng hiện tại",
+    "bbox": [
+     685,
+     943,
+     844,
+     966
+    ]
+   },
+   "rTestDate/Time": {
+    "vi": "Ngày/giờ kiểm tra",
+    "bbox": [
+     668,
+     11,
+     846,
+     40
+    ]
+   }
+  },
+  "add": [
+   {
+    "vi": "Nước toàn thân",
+    "bbox": [
+     336,
+     146,
+     476,
+     168
+    ]
+   },
+   {
+    "vi": "Khối nạc mềm",
+    "bbox": [
+     487,
+     146,
+     606,
+     168
+    ]
+   },
+   {
+    "vi": "Cân đối",
+    "bbox": [
+     1100,
+     884,
+     1181,
+     908
+    ]
+   },
+   {
+    "vi": "Cân đối",
+    "bbox": [
+     1100,
+     924,
+     1181,
+     948
+    ]
+   },
+   {
+    "vi": "Cân đối",
+    "bbox": [
+     1100,
+     964,
+     1181,
+     988
+    ]
+   },
+   {
+    "vi": "Hơi mất | cân đối",
+    "bbox": [
+     1180,
+     874,
+     1270,
+     914
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Hơi mất | cân đối",
+    "bbox": [
+     1180,
+     912,
+     1270,
+     954
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Hơi mất | cân đối",
+    "bbox": [
+     1180,
+     952,
+     1270,
+     993
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Rất mất | cân đối",
+    "bbox": [
+     1300,
+     874,
+     1391,
+     914
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Rất mất | cân đối",
+    "bbox": [
+     1300,
+     913,
+     1391,
+     954
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Rất mất | cân đối",
+    "bbox": [
+     1300,
+     950,
+     1391,
+     993
+    ],
+    "lines": 2
+   },
+   {
+    "vi": "Kiểm soát cân nặng",
+    "bbox": [
+     943,
+     684,
+     1081,
+     708
+    ],
+    "left": true
+   },
+   {
+    "vi": "Cân nặng mục tiêu",
+    "bbox": [
+     943,
+     716,
+     1070,
+     743
+    ],
+    "left": true
+   },
+   {
+    "vi": "Kiểm soát cân nặng",
+    "bbox": [
+     943,
+     747,
+     1075,
+     776
+    ],
+    "left": true
+   },
+   {
+    "vi": "Kiểm soát mỡ",
+    "bbox": [
+     943,
+     780,
+     1044,
+     805
+    ],
+    "left": true
+   },
+   {
+    "vi": "Kiểm soát cơ",
+    "bbox": [
+     943,
+     812,
+     1077,
+     836
+    ],
+    "left": true
+   }
+  ]
+ },
+ "img_p0776_x11612.jpeg": {
+  "drop": [
+   "ndations",
+   "recommer",
+   "and",
+   "inquiry"
+  ],
+  "set": {
+   "Most": "Khả năng",
+   "likely": "cao nhất"
+  },
+  "add": [
+   {
+    "vi": "thăm hỏi và khuyến nghị",
+    "bbox": [
+     1529,
+     68,
+     1570,
+     623
+    ],
+    "vert": true
+   },
+   {
+    "vi": "là…\"",
+    "bbox": [
+     1622,
+     884,
+     1702,
+     926
+    ]
+   }
+  ]
+ },
+ "img_p1461_x21428.jpeg": {
+  "set": {
+   "Resolved infection": {
+    "vi": "Nhiễm đã khỏi | (Nhiễm ẩn)",
+    "bbox": [
+     1295,
+     724,
+     1592,
+     807
+    ],
+    "lines": 2
+   },
+   "HBeAg- chronic hepatitis (Occult infection)": {
+    "vi": "HBeAg - | viêm gan mạn",
+    "bbox": [
+     1000,
+     726,
+     1293,
+     807
+    ],
+    "lines": 2
+   }
+  }
+ },
+ "img_p1897_x29795.jpeg": {
+  "set": {
+   "ObesityIlObesity Il": "Béo phì độ II Béo phì độ III",
+   "BMIhassomelimitationsandanactual diagnosisofoverweightorobesityshouldbemade": {
+    "vi": "BMI có một số hạn chế và chẩn đoán thừa cân hoặc béo phì thực sự phải do nhân viên y tế đưa ra. Béo phì liên quan đến bệnh tim, một số loại ung thư, đái tháo đường típ 2 và các nguy cơ sức khỏe khác. BMI của một người càng cao trên 25 thì nguy cơ liên quan đến cân nặng càng lớn.",
+    "bbox": [
+     864,
+     926,
+     1730,
+     1030
+    ],
+    "lines": 4,
+    "left": true
+   },
+   "21August 2025ID:A0821250D aWholeBody | 21August202512:56Version13.3.0.1 | AutoWholeBodyFanBeam": {
+    "vi": "21 tháng 8 2025 ID: A0821250D | Toàn thân | 21 tháng 8 2025 12:56 Phiên bản 13.3.0.1 | Tự động, toàn thân, chùm tia quạt",
+    "lines": 4,
+    "left": true
+   }
+  },
+  "drop": [
+   "type2diabetes,andotherhealthrisks.Thehigheraperson'sBMlisabove25,thegreater theirweight-relatedrisks."
+  ]
+ },
+ "img_p2358_x36608.jpeg": {
+  "set": {
+   "Repeat or alternative diagnostic imaging": {
+    "vi": "Lặp lại hoặc dùng chẩn đoán hình ảnh thay thế sau 3–6 tháng",
+    "bbox": [
+     868,
+     533,
+     1024,
+     733
+    ],
+    "lines": 5
+   },
+   "Returnto ultrasound surveillance in6months, although repeat diagnostic imaging can": {
+    "vi": "Quay lại tầm soát bằng siêu âm sau 6 tháng, dù có thể cân nhắc lặp lại chẩn đoán hình ảnh",
+    "bbox": [
+     666,
+     535,
+     811,
+     866
+    ],
+    "lines": 10
+   }
+  },
+  "drop": [
+   "months",
+   "considered"
+  ]
+ },
+ "img_p2360_x36634.jpeg": {
+  "drop": [
+   "Notf",
+   "feasible"
+  ],
+  "set": {
+   "*Exceptforthosewithtumourburdenacceptablefortransplant | ResectionmaybeconsideredforsingleperipheralHCCwith adequateremnantlivervolume": "*Ngoại trừ người có tải lượng u chấp nhận được để ghép gan | ^Có thể cân nhắc cắt gan đối với HCC đơn độc ở ngoại vi có thể tích gan còn lại đủ"
+  },
+  "add": [
+   {
+    "vi": "Không",
+    "bbox": [
+     1709,
+     1133,
+     1733,
+     1174
+    ],
+    "vert": true
+   },
+   {
+    "vi": "khả thi",
+    "bbox": [
+     1733,
+     1113,
+     1759,
+     1193
+    ],
+    "vert": true
+   },
+   {
+    "vi": "Không",
+    "bbox": [
+     1709,
+     1304,
+     1733,
+     1342
+    ],
+    "vert": true
+   },
+   {
+    "vi": "khả thi",
+    "bbox": [
+     1733,
+     1284,
+     1759,
+     1362
+    ],
+    "vert": true
+   },
+   {
+    "vi": "Không khả thi",
+    "bbox": [
+     1924,
+     1168,
+     1948,
+     1280
+    ],
+    "vert": true
+   }
+  ]
+ },
+ "img_p2366_x36699.jpeg": {
+  "set": {
+   "Tumor": "Khối u"
+  },
+  "add": [
+   {
+    "vi": "Khối u",
+    "bbox": [
+     796,
+     51,
+     856,
+     72
+    ]
+   }
+  ]
+ },
+ "img_p0747_x10872.jpeg": {
+  "set": {
+   "Pressure qinq": "Bóng bơm áp lực"
+  }
+ },
+ "img_p0154_x1996.jpeg": {
+  "drop": [
+   "bodies"
+  ],
+  "set": {
+   "ATP Multivesicular": {
+    "vi": "Thể đa túi",
+    "bbox": [
+     828,
+     484,
+     1011,
+     567
+    ],
+    "lines": 2
+   },
+   "Apoptotic body": "Thể apoptosis"
+  }
+ },
+ "img_p0133_x1885.jpeg": {
+  "set": {
+   "Simple acinus": "Acinus đơn"
+  }
+ },
+ "img_p1703_x26228.jpeg": {
+  "set": {
+   "WCC (10%/L)": "Bạch cầu (10⁹/L)"
+  }
+ },
+ "img_p1056_x14928.jpeg": {
+  "set": {
+   "Reviewriskfactorsandclinicalcharacteristics: | e.g.cholecystectomy,liver transplantation, previous biliary tract disease, ulcerative colitis,chronicpancreatitis,malignancy,e": "Xem xét các yếu tố nguy cơ và đặc điểm lâm sàng: | VD: cắt túi mật, ghép gan, bệnh đường mật trước đó, viêm loét đại tràng, viêm tụy mạn, bệnh ác tính, v.v."
+  }
+ },
+ "img_p0268_x3780.jpeg": {
+  "set": {
+   "ACHIEVE\"": "ACHIEVE\"",
+   "AFullyAutomatie": "AFullyAutomatie"
+  }
+ },
+ "img_p2433_x37645.jpeg": {
+  "set": {
+   "India": "India",
+   "Turkiye": "Turkiye",
+   "Korea": "Korea",
+   "China": "China",
+   "USA": "USA",
+   "Saudi Arabia": "Saudi Arabia",
+   "Japan": "Japan",
+   "Canada": "Canada",
+   "Iran": "Iran",
+   "Colombia": "Colombia",
+   "Brazil": "Brazil",
+   "Argentina": "Argentina",
+   "Germany": "Germany",
+   "Thailand": "Thailand",
+   "Poland": "Poland",
+   "Italy": "Italy",
+   "Belgium": "Belgium",
+   "Chile": "Chile",
+   "Netherlands | Mexico": "Netherlands | Mexico",
+   "France": "France",
+   "Singapore·": "Singapore·",
+   "IsraeP": "IsraeP",
+   "Czech Republic | Switzerland": "Czech Republic | Switzerland",
+   "Peru°": "Peru°",
+   "Spain": "Spain",
+   "Romania": "Romania",
+   "Belarus": "Belarus",
+   "United Arab Emirates": "United Arab Emirates",
+   "Austria": "Austria",
+   "Costa Rica": "Costa Rica",
+   "Norway": "Norway",
+   "TRANSPLANTATION": "TRANSPLANTATION"
+  }
+ },
+ "img_p0825_x12429.jpeg": {
+  "left_all": true
+ },
+ "img_p0771_x11571.jpeg": {
+  "drop": [
+   "Palliative care | Any stage of disease | Continuation of disease directed",
+   "treatments allowed"
+  ],
+  "add": [
+   {
+    "vi": "Chăm sóc giảm nhẹ",
+    "bbox": [
+     165,
+     230,
+     455,
+     285
+    ]
+   },
+   {
+    "vi": "Mọi giai đoạn bệnh",
+    "bbox": [
+     208,
+     290,
+     455,
+     372
+    ],
+    "lines": 2,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Được phép tiếp tục điều trị hướng bệnh",
+    "bbox": [
+     208,
+     376,
+     455,
+     536
+    ],
+    "lines": 4,
+    "left": true,
+    "pin": true
+   }
+  ]
+ },
+ "img_p0313_x4291.jpeg": {
+  "erase_all": true
+ },
+ "img_p0370_x4950.jpeg": {
+  "erase_all": true
+ },
+ "img_p0899_x13367.jpeg": {
+  "erase_all": true
+ },
+ "img_p1822_x28540.jpeg": {
+  "erase_all": true
+ },
+ "img_p0453_x6145.jpeg": {
+  "set": {
+   "Validated": "Kiểm chứng"
+  }
+ },
+ "img_p0922_x13482.jpeg": {
+  "drop": [
+   "Specific signs | ·NRH | ·OPV | ISC (only explants)",
+   "Non-specific signs | ·sinusoidal dilatation abnormalperiportal vesels herniatedportalveins"
+  ],
+  "add": [
+   {
+    "vi": "Dấu hiệu đặc hiệu",
+    "bbox": [
+     344,
+     477,
+     480,
+     501
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "NRH",
+    "bbox": [
+     385,
+     502,
+     474,
+     526
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "OPV",
+    "bbox": [
+     385,
+     527,
+     474,
+     551
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "ISC (chỉ ở gan lấy ra khi ghép)",
+    "bbox": [
+     385,
+     552,
+     480,
+     601
+    ],
+    "lines": 2,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Dấu hiệu không đặc hiệu",
+    "bbox": [
+     500,
+     477,
+     743,
+     501
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "giãn xoang gan",
+    "bbox": [
+     541,
+     502,
+     743,
+     526
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "mạch máu quanh cửa bất thường",
+    "bbox": [
+     541,
+     527,
+     743,
+     576
+    ],
+    "lines": 2,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "thoát vị tĩnh mạch cửa",
+    "bbox": [
+     541,
+     577,
+     745,
+     601
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   }
+  ]
+ },
+ "img_p1452_x21351.jpeg": {
+  "drop": [
+   "Potential targetsforimmunemodulation: | ·Enhanceinnateimmunity | Restore T cell function (e.g. anti-PD-1) | StimulateBcellresponses | Modulate liverinflammation",
+   "Adaptive immuneresponse | ·CD8+Tcell(CTL) | ·CD4+T cells(helper) | Bcells(antibody production)"
+  ],
+  "add": [
+   {
+    "vi": "Các đích điều hòa miễn dịch tiềm năng:",
+    "bbox": [
+     1197,
+     5,
+     1796,
+     38
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Tăng cường miễn dịch bẩm sinh",
+    "bbox": [
+     1226,
+     48,
+     1603,
+     82
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Phục hồi chức năng tế bào T (VD: anti-PD-1)",
+    "bbox": [
+     1226,
+     87,
+     1796,
+     121
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Kích thích đáp ứng tế bào B",
+    "bbox": [
+     1226,
+     127,
+     1620,
+     161
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Điều hòa viêm gan",
+    "bbox": [
+     1226,
+     166,
+     1640,
+     200
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Đáp ứng miễn dịch thích ứng",
+    "bbox": [
+     518,
+     708,
+     925,
+     739
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Tế bào T CD8+ (CTL)",
+    "bbox": [
+     548,
+     741,
+     900,
+     770
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Tế bào T CD4+ (hỗ trợ)",
+    "bbox": [
+     548,
+     772,
+     900,
+     802
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   },
+   {
+    "vi": "Tế bào B (sản xuất kháng thể)",
+    "bbox": [
+     548,
+     804,
+     900,
+     835
+    ],
+    "lines": 1,
+    "left": true,
+    "pin": true
+   }
+  ]
+ }
+}

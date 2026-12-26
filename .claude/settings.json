@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python .claude/skills/medical-pdf-translate/scripts/*)",
+      "Bash(bash .claude/skills/medical-pdf-translate/scripts/setup_env.sh)",
+      "Bash(agy usage)",
+      "Bash(agy models)"
+    ]
+  }
+}

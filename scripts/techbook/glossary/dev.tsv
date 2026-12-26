@@ -1,0 +1,100 @@
+infrastructure as code	hạ tầng dưới dạng mã (Infrastructure as Code)
+continuous integration	tích hợp liên tục (CI)
+continuous delivery	phân phối liên tục (CD)
+version control	quản lý phiên bản
+configuration management	quản lý cấu hình
+load balancer	bộ cân bằng tải
+load balancing	cân bằng tải
+orchestration	điều phối (orchestration)
+container	container
+virtual machine	máy ảo (VM)
+rolling deployment	triển khai cuốn chiếu (rolling deployment)
+deployment	triển khai (deployment)
+environment variable	biến môi trường
+environment	môi trường
+monitoring	giám sát
+observability	khả năng quan sát (observability)
+logging	ghi log
+authentication	xác thực
+authorization	phân quyền
+encryption	mã hoá
+secret	secret
+availability	tính sẵn sàng
+high availability	tính sẵn sàng cao
+scalability	khả năng mở rộng
+latency	độ trễ
+throughput	thông lượng
+replication	sao chép dữ liệu (replication)
+partitioning	phân vùng (partitioning)
+sharding	phân mảnh (sharding)
+transaction	giao dịch (transaction)
+consistency	tính nhất quán
+eventual consistency	nhất quán sau cùng (eventual consistency)
+consensus	đồng thuận
+fault tolerance	khả năng chịu lỗi
+index	chỉ mục
+query	truy vấn
+schema	lược đồ (schema)
+data model	mô hình dữ liệu
+batch processing	xử lý theo lô
+stream processing	xử lý luồng
+event sourcing	event sourcing
+message broker	message broker
+data warehouse	kho dữ liệu (data warehouse)
+relational database	cơ sở dữ liệu quan hệ
+database	cơ sở dữ liệu
+component	component
+props	props
+state	state
+hook	hook
+render	render
+rendering	render
+event handler	hàm xử lý sự kiện (event handler)
+lifecycle	vòng đời
+server-side rendering	render phía máy chủ (SSR)
+client-side	phía client
+unit test	kiểm thử đơn vị (unit test)
+unit testing	kiểm thử đơn vị
+type checking	kiểm tra kiểu
+type-checking	kiểm tra kiểu
+static typing	kiểu tĩnh
+interface	interface
+class	lớp (class)
+object	đối tượng
+method	phương thức
+function	hàm
+instance	thể hiện (instance)
+inheritance	kế thừa
+dependency injection	tiêm phụ thuộc (dependency injection)
+dependency	dependency
+inversion of control	đảo ngược điều khiển (IoC)
+bean	bean
+spring context	Spring context
+annotation	annotation
+aspect	aspect
+aspect-oriented programming	lập trình hướng khía cạnh (AOP)
+request	request
+response	response
+endpoint	endpoint
+middleware	middleware
+framework	framework
+library	thư viện
+navigation	điều hướng
+gesture	cử chỉ
+animation	hoạt ảnh
+responsive layout	bố cục đáp ứng (responsive layout)
+offline	ngoại tuyến (offline)
+source code	mã nguồn
+repository	repository
+pull request	pull request
+branch	nhánh
+build	build
+package	gói (package)
+tooling	bộ công cụ
+best practice	thực hành tốt
+trade-off	đánh đổi
+use case	tình huống sử dụng
+foundation model	mô hình nền tảng (foundation model)
+prompt engineering	kỹ thuật viết prompt (prompt engineering)
+evaluation	đánh giá
+inference optimization	tối ưu suy luận (inference)

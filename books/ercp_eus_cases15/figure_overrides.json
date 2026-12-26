@@ -1,0 +1,88 @@
+{
+ "fig_0285_001.png": {
+  "drop": [
+   "Enteroscopy"
+  ],
+  "set": {
+   "Specific Challenges of Altered Anatomy": {
+    "vi": "Thách thức đặc thù của nội soi ruột non trên giải phẫu biến đổi",
+    "bbox": [
+     140,
+     16,
+     1110,
+     68
+    ],
+    "lines": 1
+   },
+   "Duodenoicope": {
+    "vi": "Ống soi tá tràng",
+    "bbox": [
+     856,
+     100,
+     976,
+     120
+    ]
+   }
+  }
+ },
+ "fig_0500_004.png": {
+  "set": {
+   "fit for surgeryneeded": {
+    "vi": "Đủ điều kiện | phẫu thuật",
+    "bbox": [
+     290,
+     474,
+     378,
+     532
+    ],
+    "lines": 2
+   },
+   "ERCPif": {
+    "vi": "ERCP | nếu cần",
+    "bbox": [
+     393,
+     472,
+     478,
+     532
+    ],
+    "lines": 2
+   }
+  }
+ },
+ "fig_0444_002.png": {
+  "set": {
+   "Long and short axis dimensions (for all lymph nodes undergoing FNA or for most": {
+    "vi": "Kích thước trục dài và trục ngắn (cho tất cả hạch bạch huyết được làm FNA hoặc cho hạch có hình ảnh đáng lo ngại nhất nếu không thực hiện FNA)",
+    "bbox": [
+     192,
+     1094,
+     1146,
+     1168
+    ],
+    "lines": 2
+   }
+  }
+ },
+ "fig_0321_004.png": {
+  "set": {
+   "Clear": {
+    "vi": "Dịch trong",
+    "bbox": [
+     950,
+     835,
+     1080,
+     867
+    ]
+   },
+   "Bile": {
+    "vi": "Có mật",
+    "bbox": [
+     752,
+     836,
+     840,
+     866
+    ]
+   }
+  }
+ }
+}

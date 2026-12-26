@@ -1,0 +1,128 @@
+{
+ "id": "spring",
+ "title": "Spring Start Here (2nd ed.)",
+ "title_vi": "Bắt đầu với Spring",
+ "field": "lập trình Java, Spring Boot, backend",
+ "first": 1,
+ "last": 435,
+ "softbox": true,
+ "codetext": true,
+ "top": 20,
+ "bottom": 775,
+ "glossary": [
+  "dev"
+ ],
+ "sizes": [
+  [
+   27,
+   1
+  ],
+  [
+   20,
+   2
+  ],
+  [
+   16.5,
+   3
+  ]
+ ],
+ "bold_h3": true,
+ "chapters": [
+  {
+   "page": 4,
+   "title": "welcome"
+  },
+  {
+   "page": 6,
+   "title": "Spring in the real world",
+   "no": "1"
+  },
+  {
+   "page": 32,
+   "title": "The Spring context: Defining beans",
+   "no": "2"
+  },
+  {
+   "page": 63,
+   "title": "The Spring context: Wiring beans",
+   "no": "3"
+  },
+  {
+   "page": 95,
+   "title": "The Spring context: Using abstractions",
+   "no": "4"
+  },
+  {
+   "page": 133,
+   "title": "The Spring context: Bean scopes and life cycle",
+   "no": "5"
+  },
+  {
+   "page": 165,
+   "title": "Using aspects with Spring AOP",
+   "no": "6"
+  },
+  {
+   "page": 212,
+   "title": "Understanding Spring Boot and Spring",
+   "no": "7"
+  },
+  {
+   "page": 253,
+   "title": "Implementing web apps with Spring Boot and Spring MVC",
+   "no": "8"
+  },
+  {
+   "page": 287,
+   "title": "Using the Spring web scopes",
+   "no": "9"
+  },
+  {
+   "page": 329,
+   "title": "Implementing REST services",
+   "no": "10"
+  },
+  {
+   "page": 366,
+   "title": "Answers to questions",
+   "no": "A",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 391,
+   "title": "Working with the book’s projects",
+   "no": "B",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 397,
+   "title": "A quick introduction to HTTP",
+   "no": "C",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 411,
+   "title": "Using JSON formatting",
+   "no": "D",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 415,
+   "title": "Installing MySQL and creating a database",
+   "no": "E",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 430,
+   "title": "Recommended tools",
+   "no": "F",
+   "label": "PHỤ LỤC"
+  },
+  {
+   "page": 432,
+   "title": "Recommended learning materials for further study",
+   "no": "G",
+   "label": "PHỤ LỤC"
+  }
+ ]
+}

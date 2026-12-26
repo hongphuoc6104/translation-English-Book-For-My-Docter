@@ -1,0 +1,210 @@
+{
+ "title": "Acute Pancreatitis",
+ "title_vi": "Viêm tụy cấp: Hướng dẫn thực hành cho bác sĩ lâm sàng (2024)",
+ "specialty": "Tiêu hóa – Tụy mật",
+ "pdf": "source_books/ALGrawany_Acute_Pancreatitis_A_Practical_Guide_for_Clinicians_2024.pdf",
+ "total_pages": 248,
+ "glossaries": [
+  "glossaries/gastro_vi_glossary.csv",
+  "glossaries/hepatology_vi_glossary.csv"
+ ],
+ "extractor": "columns",
+ "profile": {},
+ "columns_cfg": {
+  "table_notes": {
+   "138": [
+    "Table 2",
+    "[Ghi chú khi dịch: bản gốc in dấu “_” ở chỗ đáng lẽ là dấu so sánh (> hoặc <) trong cột Thông số; bản dịch giữ nguyên như bản gốc. Cần tra nguồn khác trước khi dùng các ngưỡng này.]"
+   ]
+  },
+  "content_y": [
+   52,
+   688
+  ],
+  "first_y": [
+   52,
+   663
+  ],
+  "affil": 530,
+  "title_bottom": 175,
+  "cap_two_col": true,
+  "fig_re": "^Fig\\. \\d+",
+  "tab_re": "^Table \\d+",
+  "styles": [
+   [
+    "^MyriadPro-Bold\\|16",
+    "title"
+   ],
+   [
+    "^MyriadPro-Regular\\|12",
+    "author"
+   ],
+   [
+    "^MyriadPro-Bold\\|11\\.5",
+    "h2"
+   ],
+   [
+    "^MyriadPro-Bold\\|11\\.0",
+    "h3"
+   ],
+   [
+    "^MyriadPro-Bold\\|10\\.[05]",
+    "h4"
+   ],
+   [
+    "^MyriadPro-Regular\\|8\\.5",
+    "drop"
+   ],
+   [
+    "^TimesLTStd-(Bold|BoldItalic|Italic)\\|10",
+    "body"
+   ],
+   [
+    "^(TimesLTStd|TimesNewRomanPS)[^|]*\\|(9\\.[3-9]|10\\.0)\\|",
+    "body"
+   ],
+   [
+    "^(TimesLTStd|TimesNewRomanPS)[^|]*\\|(7\\.5|8\\.\\d)\\|",
+    "small"
+   ]
+  ]
+ },
+ "parts": [
+  [
+   9,
+   "Part I: Clinically Relevant Science"
+  ],
+  [
+   120,
+   "Part II: Clinical Management"
+  ]
+ ],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Epidemiology of Acute Pancreatitis",
+   "start_page": 10,
+   "end_page": 29,
+   "pages": 20
+  },
+  {
+   "chapter": 2,
+   "title": "Genetic Factors in Acute Pancreatitis",
+   "start_page": 30,
+   "end_page": 45,
+   "pages": 16
+  },
+  {
+   "chapter": 3,
+   "title": "Acinar Cell Events Initiating Acute Pancreatitis",
+   "start_page": 46,
+   "end_page": 66,
+   "pages": 21
+  },
+  {
+   "chapter": 4,
+   "title": "Pathophysiology of Local Pancreatic Complications",
+   "start_page": 67,
+   "end_page": 81,
+   "pages": 15
+  },
+  {
+   "chapter": 5,
+   "title": "Mechanisms in Systemic Inflammation",
+   "start_page": 82,
+   "end_page": 92,
+   "pages": 11
+  },
+  {
+   "chapter": 6,
+   "title": "Mechanisms of Organ Failure",
+   "start_page": 93,
+   "end_page": 119,
+   "pages": 27
+  },
+  {
+   "chapter": 7,
+   "title": "Post-ERCP Pancreatitis and Prevention",
+   "start_page": 121,
+   "end_page": 133,
+   "pages": 13
+  },
+  {
+   "chapter": 8,
+   "title": "Diagnosis and Severity of Acute Pancreatitis",
+   "start_page": 134,
+   "end_page": 143,
+   "pages": 10
+  },
+  {
+   "chapter": 9,
+   "title": "Acute Pancreatitis: Pain and Analgesia",
+   "start_page": 144,
+   "end_page": 151,
+   "pages": 8
+  },
+  {
+   "chapter": 10,
+   "title": "Fluids and Resuscitation",
+   "start_page": 152,
+   "end_page": 161,
+   "pages": 10
+  },
+  {
+   "chapter": 11,
+   "title": "Nutritional Support",
+   "start_page": 162,
+   "end_page": 175,
+   "pages": 14
+  },
+  {
+   "chapter": 12,
+   "title": "Antibiotics and Probiotics",
+   "start_page": 176,
+   "end_page": 183,
+   "pages": 8
+  },
+  {
+   "chapter": 13,
+   "title": "Managing Biliary Pancreatitis",
+   "start_page": 184,
+   "end_page": 190,
+   "pages": 7
+  },
+  {
+   "chapter": 14,
+   "title": "Managing Hypertriglyceridaemia-Associated Acute Pancreatitis",
+   "start_page": 191,
+   "end_page": 201,
+   "pages": 11
+  },
+  {
+   "chapter": 15,
+   "title": "Managing Idiopathic Pancreatitis",
+   "start_page": 202,
+   "end_page": 214,
+   "pages": 13
+  },
+  {
+   "chapter": 16,
+   "title": "Managing Local Complications",
+   "start_page": 215,
+   "end_page": 231,
+   "pages": 17
+  },
+  {
+   "chapter": 17,
+   "title": "Managing Organ Failure in Acute Pancreatitis",
+   "start_page": 232,
+   "end_page": 248,
+   "pages": 17
+  }
+ ],
+ "front": {
+  "Lời nói đầu": [
+   5,
+   6
+  ]
+ },
+ "title_en": "Acute Pancreatitis: A Practical Guide for Clinicians"
+}

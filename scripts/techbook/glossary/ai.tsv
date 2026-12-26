@@ -1,0 +1,197 @@
+natural language processing	xử lý ngôn ngữ tự nhiên (NLP)
+machine learning	học máy
+deep learning	học sâu
+neural network	mạng nơ-ron
+feedforward network	mạng truyền thẳng
+recurrent neural network	mạng nơ-ron hồi quy (RNN)
+large language model	mô hình ngôn ngữ lớn (LLM)
+language model	mô hình ngôn ngữ
+language modeling	mô hình hoá ngôn ngữ
+masked language model	mô hình ngôn ngữ che (masked language model)
+token	token
+tokenization	tách token (tokenization)
+tokenizer	bộ tách token (tokenizer)
+word type	loại từ (word type)
+instance	trường hợp
+corpus	ngữ liệu (corpus)
+corpora	ngữ liệu
+vocabulary	từ vựng
+morpheme	hình vị
+subword	từ con (subword)
+regular expression	biểu thức chính quy
+edit distance	khoảng cách chỉnh sửa
+minimum edit distance	khoảng cách chỉnh sửa tối thiểu
+dynamic programming	quy hoạch động
+alignment	gióng hàng (alignment)
+backtrace	truy vết ngược (backtrace)
+n-gram	n-gram
+smoothing	làm trơn (smoothing)
+interpolation	nội suy
+backoff	lùi bậc (backoff)
+perplexity	perplexity
+entropy	entropy
+cross-entropy	entropy chéo
+noisy channel	kênh nhiễu (noisy channel)
+training set	tập huấn luyện
+test set	tập kiểm tra
+development set	tập phát triển (dev set)
+validation set	tập kiểm định
+cross-validation	kiểm định chéo
+overfitting	quá khớp (overfitting)
+underfitting	chưa khớp (underfitting)
+regularization	điều chuẩn (regularization)
+supervised learning	học có giám sát
+unsupervised learning	học không giám sát
+self-supervised	tự giám sát
+reinforcement learning	học tăng cường
+transfer learning	học chuyển giao
+classifier	bộ phân loại
+classification	phân loại
+text classification	phân loại văn bản
+logistic regression	hồi quy logistic
+naive bayes	naive Bayes
+feature	đặc trưng
+weight	trọng số
+bias term	hệ số chặn (bias term)
+bias	độ lệch (bias)
+loss function	hàm mất mát
+loss	mất mát
+gradient descent	hạ gradient (gradient descent)
+stochastic gradient descent	hạ gradient ngẫu nhiên (SGD)
+learning rate	tốc độ học
+hyperparameter	siêu tham số
+parameter	tham số
+backpropagation	lan truyền ngược
+activation function	hàm kích hoạt
+hidden layer	tầng ẩn
+layer	tầng
+hidden state	trạng thái ẩn
+computation graph	đồ thị tính toán
+embedding	embedding
+static embedding	embedding tĩnh
+contextual embedding	embedding theo ngữ cảnh
+vector semantics	ngữ nghĩa vector
+cosine similarity	độ tương đồng cosine
+dot product	tích vô hướng
+matrix	ma trận
+transpose	chuyển vị
+attention	cơ chế chú ý (attention)
+self-attention	tự chú ý (self-attention)
+multi-head attention	chú ý đa đầu (multi-head attention)
+attention head	đầu chú ý (attention head)
+transformer	transformer
+transformer block	khối transformer
+residual connection	kết nối phần dư
+residual stream	dòng phần dư (residual stream)
+layer normalization	chuẩn hoá tầng (layer norm)
+positional embedding	embedding vị trí
+encoder	bộ mã hoá (encoder)
+decoder	bộ giải mã (decoder)
+decoding	giải mã (decoding)
+greedy decoding	giải mã tham lam
+beam search	tìm kiếm chùm (beam search)
+sampling	lấy mẫu
+temperature	nhiệt độ (temperature)
+context window	cửa sổ ngữ cảnh
+logit	logit
+prompt	prompt
+prompting	viết prompt (prompting)
+in-context learning	học trong ngữ cảnh (in-context learning)
+few-shot	few-shot
+zero-shot	zero-shot
+chain-of-thought	chuỗi suy luận (chain-of-thought)
+pretraining	tiền huấn luyện
+post-training	hậu huấn luyện
+fine-tuning	tinh chỉnh (fine-tuning)
+finetuning	tinh chỉnh (fine-tuning)
+instruction tuning	tinh chỉnh theo chỉ dẫn (instruction tuning)
+preference alignment	căn chỉnh theo sở thích (preference alignment)
+reward model	mô hình phần thưởng
+retrieval-augmented generation	sinh có tăng cường truy xuất (RAG)
+information retrieval	truy xuất thông tin
+question answering	hỏi đáp
+inverted index	chỉ mục ngược
+hallucination	ảo giác (hallucination)
+agent	tác tử (agent)
+inference	suy luận
+machine translation	dịch máy
+sequence labeling	gán nhãn chuỗi
+part-of-speech tagging	gán nhãn từ loại
+part of speech	từ loại
+named entity recognition	nhận dạng thực thể có tên (NER)
+named entity	thực thể có tên
+hidden markov model	mô hình Markov ẩn (HMM)
+conditional random field	trường ngẫu nhiên có điều kiện (CRF)
+viterbi algorithm	thuật toán Viterbi
+parsing	phân tích cú pháp
+parser	bộ phân tích cú pháp
+parse tree	cây cú pháp
+context-free grammar	văn phạm phi ngữ cảnh (CFG)
+constituency parsing	phân tích cú pháp thành phần
+dependency parsing	phân tích cú pháp phụ thuộc
+treebank	ngân hàng cây cú pháp (treebank)
+lemma	dạng từ điển (lemma)
+stemming	rút gốc từ (stemming)
+word sense disambiguation	phân giải nghĩa từ
+semantic role labeling	gán nhãn vai nghĩa
+thematic role	vai nghĩa
+information extraction	trích xuất thông tin
+relation extraction	trích xuất quan hệ
+knowledge graph	đồ thị tri thức
+event extraction	trích xuất sự kiện
+coreference resolution	phân giải đồng tham chiếu
+coreference	đồng tham chiếu
+anaphora	hồi chỉ
+antecedent	tiền ngữ
+mention	lần nhắc đến (mention)
+entity linking	liên kết thực thể
+discourse	diễn ngôn
+coherence	mạch lạc
+sentiment analysis	phân tích cảm xúc
+lexicon	từ điển từ vựng (lexicon)
+connotation	nghĩa hàm ẩn
+automatic speech recognition	nhận dạng tiếng nói tự động (ASR)
+text-to-speech	chuyển văn bản thành tiếng nói (TTS)
+word error rate	tỷ lệ lỗi từ (WER)
+character error rate	tỷ lệ lỗi ký tự (CER)
+phoneme	âm vị
+phone	âm (phone)
+phonetics	ngữ âm học
+prosody	ngôn điệu
+pitch	cao độ
+spectrogram	phổ đồ (spectrogram)
+waveform	dạng sóng
+utterance	phát ngôn
+dialogue	hội thoại
+turn	lượt lời
+precision	độ chính xác (precision)
+accuracy	độ đúng (accuracy)
+recall	độ phủ (recall)
+f-measure	độ đo F
+confusion matrix	ma trận nhầm lẫn
+gold label	nhãn chuẩn
+ground truth	đáp án chuẩn
+annotation	gán nhãn
+annotator	người gán nhãn
+baseline	đường cơ sở (baseline)
+benchmark	bộ đánh giá chuẩn (benchmark)
+statistical significance	ý nghĩa thống kê
+random variable	biến ngẫu nhiên
+probability distribution	phân phối xác suất
+conditional probability	xác suất có điều kiện
+likelihood	độ hợp lý (likelihood)
+maximum likelihood estimation	ước lượng hợp lý cực đại (MLE)
+prior probability	xác suất tiên nghiệm
+posterior	hậu nghiệm
+interpretability	khả năng diễn giải
+scaling law	quy luật mở rộng (scaling law)
+mixture of experts	hỗn hợp chuyên gia (mixture of experts)
+quantization	lượng tử hoá
+distillation	chưng cất
+synthetic data	dữ liệu tổng hợp
+clitic	yếu tố bám (clitic)
+code point	điểm mã (code point)
+discounting	chiết khấu (discounting)
+tuple	bộ (tuple)
+morphological parsing	phân tích hình thái
+standardize	chuẩn tắc hoá (standardize)

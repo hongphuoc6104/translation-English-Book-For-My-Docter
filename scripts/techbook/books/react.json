@@ -1,0 +1,167 @@
+{
+ "id": "react",
+ "title": "React and React Native (5th ed., 2024)",
+ "title_vi": "React và React Native",
+ "field": "lập trình web và di động với React, TypeScript, React Native",
+ "first": 28,
+ "last": 491,
+ "softbox": true,
+ "codetext": true,
+ "top": 54,
+ "bottom": 618,
+ "prose_fonts": "Crimson|Jost|SourceSans",
+ "glossary": [
+  "dev"
+ ],
+ "use_toc": true,
+ "chapters": [
+  {
+   "page": 28,
+   "title": "Part 1 - React"
+  },
+  {
+   "page": 30,
+   "title": "Why React?",
+   "no": "1"
+  },
+  {
+   "page": 44,
+   "title": "Rendering with JSX",
+   "no": "2"
+  },
+  {
+   "page": 62,
+   "title": "Understanding React Components and Hooks",
+   "no": "3"
+  },
+  {
+   "page": 84,
+   "title": "Event Handling in the React Way",
+   "no": "4"
+  },
+  {
+   "page": 94,
+   "title": "Crafting Reusable Components",
+   "no": "5"
+  },
+  {
+   "page": 112,
+   "title": "Type-Checking and Validation with TypeScript",
+   "no": "6"
+  },
+  {
+   "page": 132,
+   "title": "Handling Navigation with Routes",
+   "no": "7"
+  },
+  {
+   "page": 148,
+   "title": "Code Splitting Using Lazy Components and Suspense",
+   "no": "8"
+  },
+  {
+   "page": 160,
+   "title": "User Interface Framework Components",
+   "no": "9"
+  },
+  {
+   "page": 182,
+   "title": "High-Performance State Updates",
+   "no": "10"
+  },
+  {
+   "page": 196,
+   "title": "Fetching Data from a Server",
+   "no": "11"
+  },
+  {
+   "page": 212,
+   "title": "State Management in React",
+   "no": "12"
+  },
+  {
+   "page": 228,
+   "title": "Server-Side Rendering",
+   "no": "13"
+  },
+  {
+   "page": 248,
+   "title": "Unit Testing in React",
+   "no": "14"
+  },
+  {
+   "page": 270,
+   "title": "Part 2: React Native"
+  },
+  {
+   "page": 272,
+   "title": "Why React Native?",
+   "no": "15"
+  },
+  {
+   "page": 278,
+   "title": "React Native under the Hood",
+   "no": "16"
+  },
+  {
+   "page": 292,
+   "title": "Kick-Starting React Native Projects",
+   "no": "17"
+  },
+  {
+   "page": 306,
+   "title": "Building Responsive Layouts with Flexbox",
+   "no": "18"
+  },
+  {
+   "page": 328,
+   "title": "Navigating Between Screens",
+   "no": "19"
+  },
+  {
+   "page": 352,
+   "title": "Rendering Item Lists",
+   "no": "20"
+  },
+  {
+   "page": 372,
+   "title": "Geolocation and Maps",
+   "no": "21"
+  },
+  {
+   "page": 384,
+   "title": "Collecting User Input",
+   "no": "22"
+  },
+  {
+   "page": 402,
+   "title": "Responding to User Gestures",
+   "no": "23"
+  },
+  {
+   "page": 418,
+   "title": "Showing Progress",
+   "no": "24"
+  },
+  {
+   "page": 430,
+   "title": "Displaying Modal Screens",
+   "no": "25"
+  },
+  {
+   "page": 448,
+   "title": "Using Animations",
+   "no": "26"
+  },
+  {
+   "page": 460,
+   "title": "Controlling Image Display",
+   "no": "27"
+  },
+  {
+   "page": 476,
+   "title": "Going Offline",
+   "no": "28"
+  }
+ ]
+}

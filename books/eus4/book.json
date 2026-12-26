@@ -1,0 +1,370 @@
+{
+ "title": "Endoscopic Ultrasonography",
+ "title_vi": "Siêu âm nội soi (Tái bản lần thứ 4, 2024)",
+ "specialty": "Tiêu hóa – Siêu âm nội soi",
+ "pdf": "source_books/Endoscopic Ultrasonography 4E 2024.pdf",
+ "total_pages": 316,
+ "glossaries": [
+  "glossaries/endosonography_vi_glossary.csv",
+  "glossaries/gastro_vi_glossary.csv",
+  "glossaries/hepatology_vi_glossary.csv"
+ ],
+ "extractor": "columns",
+ "profile": {},
+ "columns_cfg": {
+  "content_y": [
+   45,
+   735
+  ],
+  "first_y": [
+   45,
+   692
+  ],
+  "title_bottom": 215,
+  "ignore": [
+   "^ALGrawany$"
+  ],
+  "styles": [
+   [
+    "^FrutigerLTStd-Black\\|10\\.0\\|000000",
+    "chapnum"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|16",
+    "title"
+   ],
+   [
+    "^FrutigerLTStd-Bold\\|8\\.0",
+    "author"
+   ],
+   [
+    "^MinionPro-[^|]*\\|7\\.0",
+    "affil"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|10\\.0\\|563795",
+    "h2"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|9\\.0",
+    "h3"
+   ],
+   [
+    "^MinionPro-Bold\\|9\\.7",
+    "h4"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|7",
+    "drop"
+   ],
+   [
+    "^FrutigerLTStd-[^|]*\\|[567]",
+    "small"
+   ],
+   [
+    "^MinionPro-[^|]*\\|9",
+    "body"
+   ],
+   [
+    "^STIX[^|]*\\|9",
+    "body"
+   ],
+   [
+    "^(MinionPro|STIX)[^|]*\\|8\\.5",
+    "small"
+   ],
+   [
+    "^MinionPro-[^|]*\\|(8|7|6)",
+    "small"
+   ]
+  ],
+  "fix_text": {
+   "42": [
+    [
+     "rely on the hot Scientific for a variety",
+     "rely on the hot AXIOS™ system from Boston Scientific for a variety"
+    ],
+    [
+     "a large number of<sup>AXIOS</sup>™<sup>system from Boston</sup> all stent",
+     "a large number of all stent"
+    ]
+   ],
+   "84": [
+    [
+     "3(Vs2 ) where",
+     "3(Vs<sup>2</sup>ρ) where"
+    ],
+    [
+     "and is the tissue density",
+     "and ρ is the tissue density"
+    ]
+   ],
+   "188": [
+    [
+     "a muscular artery is accompanied by an",
+     "a muscular artery is accompanied by an obliterated vein."
+    ]
+   ],
+   "190": [
+    [
+     "normal serum IgG 4 and",
+     "normal serum IgG<sub>4</sub> and"
+    ]
+   ]
+  },
+  "force_art": {
+   "23": [
+    [
+     75,
+     434,
+     308,
+     655
+    ]
+   ],
+   "26": [
+    [
+     50,
+     45,
+     288,
+     506
+    ]
+   ]
+  }
+ },
+ "parts": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "A history of endoscopic ultrasonography",
+   "start_page": 15,
+   "end_page": 18,
+   "pages": 4
+  },
+  {
+   "chapter": 2,
+   "title": "Basic principles and fundamentals of EUS imaging",
+   "start_page": 19,
+   "end_page": 28,
+   "pages": 10
+  },
+  {
+   "chapter": 3,
+   "title": "Learning EUS anatomy",
+   "start_page": 29,
+   "end_page": 40,
+   "pages": 12
+  },
+  {
+   "chapter": 4,
+   "title": "EUS instruments, room setup, and assistants",
+   "start_page": 41,
+   "end_page": 45,
+   "pages": 5
+  },
+  {
+   "chapter": 5,
+   "title": "EUS procedure: consent and sedation",
+   "start_page": 46,
+   "end_page": 51,
+   "pages": 6
+  },
+  {
+   "chapter": 6,
+   "title": "The EUS report",
+   "start_page": 52,
+   "end_page": 58,
+   "pages": 7
+  },
+  {
+   "chapter": 7,
+   "title": "Endosonography of the mediastinum",
+   "start_page": 59,
+   "end_page": 65,
+   "pages": 7
+  },
+  {
+   "chapter": 8,
+   "title": "Linear‐array EUS: normal anatomy",
+   "start_page": 66,
+   "end_page": 74,
+   "pages": 9
+  },
+  {
+   "chapter": 9,
+   "title": "High‐frequency ultrasound probes",
+   "start_page": 75,
+   "end_page": 81,
+   "pages": 7
+  },
+  {
+   "chapter": 10,
+   "title": "EUS elastography",
+   "start_page": 82,
+   "end_page": 94,
+   "pages": 13
+  },
+  {
+   "chapter": 11,
+   "title": "Fundamentals of EUS FNA",
+   "start_page": 95,
+   "end_page": 104,
+   "pages": 10
+  },
+  {
+   "chapter": 12,
+   "title": "EUS FNA cytology: material preparation and interpretation",
+   "start_page": 105,
+   "end_page": 111,
+   "pages": 7
+  },
+  {
+   "chapter": 13,
+   "title": "EUS: applications in the mediastinum",
+   "start_page": 112,
+   "end_page": 118,
+   "pages": 7
+  },
+  {
+   "chapter": 14,
+   "title": "EUS for esophageal cancer",
+   "start_page": 119,
+   "end_page": 124,
+   "pages": 6
+  },
+  {
+   "chapter": 15,
+   "title": "EUS of the stomach and duodenum",
+   "start_page": 125,
+   "end_page": 140,
+   "pages": 16
+  },
+  {
+   "chapter": 16,
+   "title": "EUS for gastrointestinal subepithelial masses",
+   "start_page": 141,
+   "end_page": 154,
+   "pages": 14
+  },
+  {
+   "chapter": 17,
+   "title": "EUS and its emerging modalities for the diagnosis and staging of pancreatic tumors",
+   "start_page": 155,
+   "end_page": 163,
+   "pages": 9
+  },
+  {
+   "chapter": 18,
+   "title": "EUS for pancreatic cysts",
+   "start_page": 164,
+   "end_page": 174,
+   "pages": 11
+  },
+  {
+   "chapter": 19,
+   "title": "The role of diagnostic EUS in inflammatory diseases of the pancreas",
+   "start_page": 175,
+   "end_page": 185,
+   "pages": 11
+  },
+  {
+   "chapter": 20,
+   "title": "Autoimmune pancreatitis",
+   "start_page": 186,
+   "end_page": 196,
+   "pages": 11
+  },
+  {
+   "chapter": 21,
+   "title": "EUS for biliary diseases",
+   "start_page": 197,
+   "end_page": 210,
+   "pages": 14
+  },
+  {
+   "chapter": 22,
+   "title": "EUS in liver disease",
+   "start_page": 211,
+   "end_page": 220,
+   "pages": 10
+  },
+  {
+   "chapter": 23,
+   "title": "Colorectal EUS",
+   "start_page": 221,
+   "end_page": 236,
+   "pages": 16
+  },
+  {
+   "chapter": 24,
+   "title": "Therapeutic EUS for cancer treatment",
+   "start_page": 237,
+   "end_page": 247,
+   "pages": 11
+  },
+  {
+   "chapter": 25,
+   "title": "EUS‐guided biliary access",
+   "start_page": 248,
+   "end_page": 255,
+   "pages": 8
+  },
+  {
+   "chapter": 26,
+   "title": "Pancreatic fluid collections",
+   "start_page": 256,
+   "end_page": 264,
+   "pages": 9
+  },
+  {
+   "chapter": 27,
+   "title": "EUS‐guided enteric anastomoses",
+   "start_page": 265,
+   "end_page": 274,
+   "pages": 10
+  },
+  {
+   "chapter": 28,
+   "title": "EUS‐guided drainage of pelvic fluid collections",
+   "start_page": 275,
+   "end_page": 280,
+   "pages": 6
+  },
+  {
+   "chapter": 29,
+   "title": "EUS hemostasis",
+   "start_page": 281,
+   "end_page": 288,
+   "pages": 8
+  },
+  {
+   "chapter": 30,
+   "title": "Training in EUS",
+   "start_page": 289,
+   "end_page": 300,
+   "pages": 12
+  },
+  {
+   "chapter": 31,
+   "title": "The future of EUS",
+   "start_page": 301,
+   "end_page": 307,
+   "pages": 7
+  }
+ ],
+ "front": {
+  "Lời nói đầu": [
+   11,
+   12
+  ],
+  "Lời cảm ơn": [
+   13,
+   13
+  ]
+ },
+ "index": [
+  309,
+  315
+ ],
+ "index_cols": 3,
+ "title_en": "Endoscopic Ultrasonography, Fourth Edition"
+}

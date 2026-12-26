@@ -1,0 +1,125 @@
+source,target,tgt_lng
+endosonography,siêu âm nội soi,vi
+endosonographer,bác sĩ siêu âm nội soi,vi
+echoendoscope,ống soi siêu âm,vi
+radial echoendoscope,ống soi siêu âm đầu dò vòng,vi
+linear echoendoscope,ống soi siêu âm đầu dò thẳng,vi
+curvilinear array,đầu dò dãy cong,vi
+linear array,đầu dò dãy thẳng,vi
+radial array,đầu dò dãy vòng,vi
+transducer,đầu dò,vi
+hypoechoic,giảm âm,vi
+hyperechoic,tăng âm,vi
+anechoic,trống âm,vi
+isoechoic,đồng âm,vi
+echotexture,cấu trúc âm,vi
+echogenicity,độ hồi âm,vi
+acoustic shadowing,bóng lưng,vi
+posterior acoustic enhancement,tăng âm phía sau,vi
+elastography,siêu âm đàn hồi,vi
+strain ratio,tỷ số biến dạng,vi
+contrast-enhanced EUS,siêu âm nội soi có thuốc cản âm,vi
+contrast-enhanced harmonic EUS,siêu âm nội soi hòa âm có thuốc cản âm,vi
+fine-needle aspiration,chọc hút kim nhỏ (FNA),vi
+fine-needle biopsy,sinh thiết kim nhỏ (FNB),vi
+EUS-guided fine-needle aspiration,chọc hút kim nhỏ dưới hướng dẫn siêu âm nội soi (EUS-FNA),vi
+EUS-guided,dưới hướng dẫn siêu âm nội soi,vi
+rapid on-site evaluation,đánh giá tế bào học tại chỗ (ROSE),vi
+stylet,nòng kim,vi
+fanning technique,kỹ thuật rẽ quạt,vi
+diagnostic yield,hiệu suất chẩn đoán,vi
+needle tract seeding,gieo rắc tế bào u theo đường kim,vi
+subepithelial lesion,tổn thương dưới biểu mô,vi
+gastrointestinal stromal tumor,u mô đệm đường tiêu hóa (GIST),vi
+leiomyoma,u cơ trơn,vi
+muscularis propria,lớp cơ,vi
+muscularis mucosae,lớp cơ niêm,vi
+submucosa,lớp dưới niêm mạc,vi
+lamina propria,lớp mô đệm niêm mạc,vi
+adventitia,lớp vỏ ngoài,vi
+serosa,lớp thanh mạc,vi
+celiac axis,động mạch thân tạng,vi
+celiac plexus block,phong bế đám rối thân tạng,vi
+celiac plexus neurolysis,hủy đám rối thân tạng,vi
+superior mesenteric artery,động mạch mạc treo tràng trên (SMA),vi
+superior mesenteric vein,tĩnh mạch mạc treo tràng trên (SMV),vi
+portal confluence,hợp lưu tĩnh mạch cửa,vi
+splenic vein,tĩnh mạch lách,vi
+main pancreatic duct,ống tụy chính,vi
+common bile duct,ống mật chủ,vi
+common hepatic duct,ống gan chung,vi
+cystic duct,ống túi mật,vi
+bile duct stricture,hẹp đường mật,vi
+indeterminate biliary stricture,hẹp đường mật chưa xác định bản chất,vi
+hilar stricture,hẹp đường mật vùng rốn gan,vi
+choledocholithiasis,sỏi ống mật chủ,vi
+major papilla,nhú tá lớn,vi
+minor papilla,nhú tá bé,vi
+ampulla of Vater,bóng Vater,vi
+ampullary adenoma,u tuyến bóng Vater,vi
+ampullectomy,cắt bóng Vater,vi
+papillectomy,cắt nhú Vater,vi
+biliary sphincterotomy,cắt cơ vòng đường mật,vi
+pancreatic sphincterotomy,cắt cơ vòng tụy,vi
+balloon sphincteroplasty,nong cơ vòng bằng bóng,vi
+sphincter of Oddi dysfunction,rối loạn chức năng cơ vòng Oddi (SOD),vi
+sphincter of Oddi manometry,đo áp lực cơ vòng Oddi,vi
+cannulation,thông nhú,vi
+deep cannulation,thông nhú sâu,vi
+guidewire,dây dẫn,vi
+duodenoscope,ống soi tá tràng,vi
+elevator,cần nâng,vi
+accessory channel,kênh thủ thuật,vi
+working channel,kênh thủ thuật,vi
+mechanical lithotripsy,tán sỏi cơ học,vi
+electrohydraulic lithotripsy,tán sỏi thủy điện (EHL),vi
+laser lithotripsy,tán sỏi bằng laser,vi
+cholangioscopy,nội soi đường mật,vi
+pancreatoscopy,nội soi ống tụy,vi
+cholangiogram,hình chụp đường mật,vi
+pancreatogram,hình chụp ống tụy,vi
+fluoroscopy,soi huỳnh quang tăng sáng,vi
+cholangiocarcinoma,ung thư đường mật,vi
+primary sclerosing cholangitis,viêm đường mật xơ cứng nguyên phát (PSC),vi
+acute cholangitis,viêm đường mật cấp,vi
+plastic stent,stent nhựa,vi
+lumen-apposing metal stent,stent kim loại áp sát lòng ống (LAMS),vi
+pancreatic duct stent,stent ống tụy,vi
+stent occlusion,tắc stent,vi
+pancreatic pseudocyst,nang giả tụy,vi
+walled-off necrosis,hoại tử có vách (WON),vi
+pancreatic fluid collection,tụ dịch tụy (PFC),vi
+acute necrotic collection,tụ dịch hoại tử cấp (ANC),vi
+necrosectomy,cắt lọc hoại tử,vi
+cystgastrostomy,mở thông nang – dạ dày,vi
+hepaticogastrostomy,nối ống gan – dạ dày,vi
+choledochoduodenostomy,nối ống mật chủ – tá tràng,vi
+gastroenterostomy,nối vị tràng,vi
+gallbladder drainage,dẫn lưu túi mật,vi
+rendezvous technique,kỹ thuật gặp nhau (rendezvous),vi
+antegrade,xuôi dòng,vi
+intraductal papillary mucinous neoplasm,u nhầy nhú nội ống (IPMN),vi
+mucinous cystic neoplasm,u nang nhầy (MCN),vi
+serous cystadenoma,u nang thanh dịch,vi
+pancreatic neuroendocrine tumor,u thần kinh nội tiết tụy (PNET),vi
+pancreatic ductal adenocarcinoma,ung thư biểu mô tuyến ống tụy (PDAC),vi
+autoimmune pancreatitis,viêm tụy tự miễn (AIP),vi
+chronic pancreatitis,viêm tụy mạn,vi
+acute pancreatitis,viêm tụy cấp,vi
+mural nodule,nốt thành nang,vi
+fiducial marker,hạt đánh dấu (fiducial),vi
+radiofrequency ablation,đốt sóng cao tần (RFA),vi
+chemoablation,hủy u bằng hóa chất,vi
+mediastinal lymph node,hạch trung thất,vi
+endobronchial ultrasound,siêu âm nội soi phế quản (EBUS),vi
+internal anal sphincter,cơ thắt trong hậu môn,vi
+external anal sphincter,cơ thắt ngoài hậu môn,vi
+adverse events,biến cố bất lợi,vi
+learning curve,đường cong học tập,vi
+surgically altered anatomy,giải phẫu thay đổi sau phẫu thuật,vi
+gastric outlet obstruction,hẹp môn vị (GOO),vi
+Roux-en-Y gastric bypass,nối tắt dạ dày Roux-en-Y (RYGB),vi
+gastroesophageal reflux disease,bệnh trào ngược dạ dày – thực quản (GERD),vi
+transoral incisionless fundoplication,tạo van đáy vị qua đường miệng không rạch (TIF),vi
+fundoplication,tạo van đáy vị,vi
+lower esophageal sphincter,cơ thắt thực quản dưới (LES),vi

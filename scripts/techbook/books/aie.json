@@ -1,0 +1,78 @@
+{
+ "id": "aie",
+ "title": "AI Engineering",
+ "title_vi": "Kỹ thuật AI",
+ "field": "kỹ thuật AI, mô hình nền tảng, mô hình ngôn ngữ lớn",
+ "first": 9,
+ "last": 931,
+ "softbox": true,
+ "codetext": true,
+ "top": 20,
+ "bottom": 775,
+ "glossary": [
+  "ai",
+  "dev"
+ ],
+ "use_toc": true,
+ "chapters": [
+  {
+   "page": 9,
+   "title": "Preface"
+  },
+  {
+   "page": 32,
+   "title": "Introduction to Building AI Applications with Foundation Models",
+   "no": "1"
+  },
+  {
+   "page": 119,
+   "title": "Understanding Foundation Models",
+   "no": "2"
+  },
+  {
+   "page": 232,
+   "title": "Evaluation Methodology",
+   "no": "3"
+  },
+  {
+   "page": 315,
+   "title": "Evaluate AI Systems",
+   "no": "4"
+  },
+  {
+   "page": 416,
+   "title": "Prompt Engineering",
+   "no": "5"
+  },
+  {
+   "page": 494,
+   "title": "RAG and Agents",
+   "no": "6"
+  },
+  {
+   "page": 594,
+   "title": "Finetuning",
+   "no": "7"
+  },
+  {
+   "page": 694,
+   "title": "Dataset Engineering",
+   "no": "8"
+  },
+  {
+   "page": 773,
+   "title": "Inference Optimization",
+   "no": "9"
+  },
+  {
+   "page": 852,
+   "title": "AI Engineering Architecture and User Feedback",
+   "no": "10"
+  },
+  {
+   "page": 930,
+   "title": "Epilogue"
+  }
+ ],
+ "pitch": 1.42
+}

@@ -1,0 +1,127 @@
+{
+ "fig_0060_002.png": {
+  "drop": [
+   "2(intermediate)=achieveswithmultipleverbal"
+  ],
+  "set": {
+   "1(novice)=unabletocompleterequiringtrainertotakeover instructionorhandsonassistance3(advanced)=achieveswithminimal verbal instruction4(superior)=achieves independentlyN/T=notattemptedforreasonsotherthantraineeskillN/A=notapplicable": {
+    "vi": "1(mới học) = không thể hoàn thành, người hướng dẫn phải làm thay; 2(trung cấp) = đạt được với nhiều lần hướng dẫn bằng lời hoặc hỗ trợ trực tiếp; 3(nâng cao) = đạt được với hướng dẫn bằng lời tối thiểu; 4(xuất sắc) = đạt được độc lập; N/T = không thực hiện vì lý do khác ngoài kỹ năng học viên; N/A = không áp dụng",
+    "bbox": [
+     44,
+     764,
+     1742,
+     894
+    ]
+   },
+   "RadialLinearBoth": "Đầu dò vòng / Đầu dò thẳng / Cả hai",
+   "Indication for EUS (mark all that apply): | CBiliary dilation | Pancreatic Cyst": {
+    "vi": "Chỉ định EUS (đánh dấu tất cả mục phù hợp):",
+    "bbox": [
+     474,
+     386,
+     1309,
+     430
+    ],
+    "lines": 1
+   }
+  },
+  "add": [
+   {
+    "vi": "□ Giãn đường mật",
+    "bbox": [
+     646,
+     442,
+     900,
+     480
+    ],
+    "left": true
+   },
+   {
+    "vi": "□ Nang tụy",
+    "bbox": [
+     646,
+     495,
+     900,
+     530
+    ],
+    "left": true
+   }
+  ]
+ },
+ "fig_0061_003.png": {
+  "drop": [
+   "2(intermediate)=achieveswithmultipleverbal"
+  ],
+  "set": {
+   "1(novice)=unabletocompleterequiringtrainertotakeover instructionorhandsonassistance3(advanced)=achieveswithminimal verbal instruction4(superior)=achieves independentlyN/T=notattemptedforreasonsotherthantraineeskillN/A=notapplicable": {
+    "vi": "1(mới học) = không thể hoàn thành, người hướng dẫn phải làm thay; 2(trung cấp) = đạt được với nhiều lần hướng dẫn bằng lời hoặc hỗ trợ trực tiếp; 3(nâng cao) = đạt được với hướng dẫn bằng lời tối thiểu; 4(xuất sắc) = đạt được độc lập; N/T = không thực hiện vì lý do khác ngoài kỹ năng học viên; N/A = không áp dụng",
+    "bbox": [
+     49,
+     228,
+     1791,
+     358
+    ]
+   }
+  }
+ },
+ "fig_0169_009.png": {
+  "erase_all": true,
+  "set": {
+   "Stack sign Apicl view": {
+    "vi": "Dấu hiệu xếp chồng (từ đỉnh)",
+    "bbox": [
+     200,
+     2,
+     556,
+     42
+    ]
+   }
+  }
+ },
+ "fig_0197_028.png": {
+  "erase_all": true
+ },
+ "fig_0199_031.png": {
+  "erase_all": true
+ },
+ "fig_0358_021.png": {
+  "set": {
+   "1) Next generation sequencing (NGS)": {
+    "vi": "1) Giải trình tự gen (NGS)",
+    "bbox": [
+     951,
+     49,
+     1158,
+     62
+    ]
+   },
+   "3) TP53 – clinical trials": {
+    "vi": "3) TP53 – thử nghiệm lâm sàng",
+    "bbox": [
+     1176,
+     258,
+     1480,
+     270
+    ]
+   },
+   "3) NRAS – MEK inhibitor binimetinib": {
+    "vi": "3) NRAS – thuốc ức chế MEK binimetinib",
+    "bbox": [
+     1176,
+     878,
+     1500,
+     891
+    ]
+   },
+   "2) NGS or IHC": {
+    "vi": "2) NGS hoặc IHC",
+    "bbox": [
+     951,
+     64,
+     1150,
+     76
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,117 @@
+source,target,tgt_lng
+heart failure with preserved ejection fraction,suy tim phân suất tống máu bảo tồn (HFpEF),vi
+heart failure with reduced ejection fraction,suy tim phân suất tống máu giảm (HFrEF),vi
+mid-range ejection fraction,phân suất tống máu khoảng giữa,vi
+left ventricular ejection fraction,phân suất tống máu thất trái (LVEF),vi
+ejection fraction,phân suất tống máu,vi
+heart failure,suy tim,vi
+expert consensus decision pathway,lộ trình quyết định đồng thuận chuyên gia (ECDP),vi
+optimal medical therapy,điều trị nội khoa tối ưu,vi
+guideline-directed medical therapy,điều trị nội khoa theo khuyến cáo,vi
+HFpEF mimics,các bệnh lý giống HFpEF,vi
+noncardiac mimics,các bệnh lý ngoài tim giống HFpEF,vi
+cardiac mimics,các bệnh lý tim giống HFpEF,vi
+mimics,các bệnh lý giống,vi
+natriuretic peptide,peptide lợi niệu natri,vi
+natriuretic peptides,peptide lợi niệu natri,vi
+sodium-glucose cotransporter-2,đồng vận chuyển natri-glucose 2 (SGLT2),vi
+SGLT2 inhibitors,thuốc ức chế SGLT2,vi
+SGLT2 inhibitor,thuốc ức chế SGLT2,vi
+mineralocorticoid receptor antagonist,thuốc đối kháng thụ thể mineralocorticoid (MRA),vi
+mineralocorticoid antagonists,thuốc đối kháng mineralocorticoid,vi
+nonsteroidal mineralocorticoid antagonist,thuốc đối kháng mineralocorticoid không steroid (nsMRA),vi
+nonsteroidal MRA,MRA không steroid,vi
+incretin-based therapies,liệu pháp dựa trên incretin,vi
+incretin-based therapy,liệu pháp dựa trên incretin,vi
+angiotensin receptor-neprilysin inhibitor,thuốc ức chế thụ thể angiotensin-neprilysin (ARNI),vi
+angiotensin receptor blocker,thuốc chẹn thụ thể angiotensin (ARB),vi
+angiotensin receptor blockers,thuốc chẹn thụ thể angiotensin (ARB),vi
+angiotensin-converting enzyme inhibitors,thuốc ức chế men chuyển angiotensin,vi
+angiotensin converting-enzyme inhibitor,thuốc ức chế men chuyển angiotensin,vi
+GLP-1 receptor agonist,thuốc đồng vận thụ thể GLP-1,vi
+GLP-1 receptor agonists,thuốc đồng vận thụ thể GLP-1,vi
+glucagon-like peptide-1,peptide giống glucagon-1 (GLP-1),vi
+beta-blockers,thuốc chẹn beta,vi
+beta-blocker,thuốc chẹn beta,vi
+loop diuretics,thuốc lợi tiểu quai,vi
+thiazide diuretics,thuốc lợi tiểu thiazide,vi
+carbonic anhydrase inhibitors,thuốc ức chế carbonic anhydrase,vi
+diuretics,thuốc lợi tiểu,vi
+dyspnea,khó thở,vi
+edema,phù,vi
+exercise intolerance,giảm khả năng gắng sức,vi
+congestion,sung huyết,vi
+volume overload,quá tải thể tích,vi
+filling pressures,áp lực đổ đầy,vi
+pulmonary capillary wedge pressure,áp lực mao mạch phổi bít (PCWP),vi
+pulmonary artery systolic pressure,áp lực tâm thu động mạch phổi (PASP),vi
+right heart catheterization,thông tim phải,vi
+cardiopulmonary exercise testing,nghiệm pháp gắng sức tim phổi,vi
+cardiopulmonary exercise test,nghiệm pháp gắng sức tim phổi,vi
+diastolic stress testing,siêu âm tim gắng sức đánh giá tâm trương,vi
+transthoracic echocardiography,siêu âm tim qua thành ngực,vi
+cardiac magnetic resonance,cộng hưởng từ tim (CMR),vi
+invasive hemodynamic measurements,đo huyết động xâm lấn,vi
+valvular heart disease,bệnh van tim,vi
+aortic stenosis,hẹp van động mạch chủ,vi
+mitral regurgitation,hở van hai lá,vi
+mitral stenosis,hẹp van hai lá,vi
+tricuspid regurgitation,hở van ba lá,vi
+pericardial constriction,co thắt màng ngoài tim,vi
+pericardial disease,bệnh màng ngoài tim,vi
+myocardial disease,bệnh cơ tim,vi
+cardiomyopathy,bệnh cơ tim,vi
+hypertrophic cardiomyopathy,bệnh cơ tim phì đại (HCM),vi
+cardiac amyloidosis,bệnh amyloidosis tim,vi
+cardiac sarcoidosis,bệnh sarcoidosis tim,vi
+hemochromatosis,bệnh nhiễm sắc tố sắt mô,vi
+ischemic heart disease,bệnh tim thiếu máu cục bộ,vi
+coronary artery disease,bệnh động mạch vành (CAD),vi
+coronary microvascular dysfunction,rối loạn chức năng vi mạch vành,vi
+atrial fibrillation,rung nhĩ,vi
+rhythm control,kiểm soát nhịp,vi
+rate control,kiểm soát tần số,vi
+catheter ablation,triệt đốt qua catheter,vi
+chronotropic incompetence,suy giảm khả năng tăng nhịp tim,vi
+hypertension,tăng huyết áp,vi
+pulmonary hypertension,tăng áp phổi,vi
+portal hypertension,tăng áp lực tĩnh mạch cửa,vi
+systolic blood pressure,huyết áp tâm thu,vi
+chronic kidney disease,bệnh thận mạn (CKD),vi
+cardiovascular-kidney-metabolic,tim mạch-thận-chuyển hóa (CKM),vi
+type 2 diabetes,đái tháo đường típ 2,vi
+type 2 diabetes mellitus,đái tháo đường típ 2,vi
+type 1 diabetes mellitus,đái tháo đường típ 1,vi
+visceral adiposity,mỡ nội tạng,vi
+visceral adipose tissue,mô mỡ nội tạng,vi
+obesity,béo phì,vi
+frailty,suy yếu,vi
+deconditioning,giảm thể lực do ít vận động,vi
+high-output states,tình trạng cung lượng cao,vi
+comorbidities,bệnh đồng mắc,vi
+caloric restriction,hạn chế năng lượng,vi
+implantable pulmonary artery monitors,thiết bị theo dõi áp lực động mạch phổi cấy ghép,vi
+implantable pulmonary artery monitor,thiết bị theo dõi áp lực động mạch phổi cấy ghép,vi
+atrial shunt device,dụng cụ tạo shunt liên nhĩ,vi
+splanchnic nerve ablation,triệt đốt thần kinh tạng,vi
+rate-adaptive atrial pacing,tạo nhịp nhĩ đáp ứng tần số,vi
+peak oxygen consumption,mức tiêu thụ oxy đỉnh,vi
+left ventricular mass index,chỉ số khối cơ thất trái (LVMI),vi
+left atrial volume index,chỉ số thể tích nhĩ trái (LAVI),vi
+relative wall thickness,độ dày thành tương đối (RWT),vi
+global longitudinal strain,sức căng dọc toàn bộ (GLS),vi
+primary endpoint,tiêu chí chính,vi
+secondary endpoint,tiêu chí phụ,vi
+composite,tiêu chí gộp,vi
+hazard ratio,tỷ số nguy cơ (HR),vi
+hyperkalemia,tăng kali máu,vi
+hypotension,hạ huyết áp,vi
+angioedema,phù mạch,vi
+gynecomastia,vú to ở nam,vi
+estimated glomerular filtration rate,mức lọc cầu thận ước tính (eGFR),vi
+sarcopenic obesity,béo phì thiểu cơ,vi
+speakers bureau,ban diễn giả,vi
+clinicians,bác sĩ lâm sàng,vi
+clinical equipoise,trạng thái cân bằng lâm sàng,vi
+Solution Set Oversight Committee,Ủy ban Giám sát Bộ Giải pháp,vi
+American College of Cardiology,Trường môn Tim mạch Hoa Kỳ (ACC),vi

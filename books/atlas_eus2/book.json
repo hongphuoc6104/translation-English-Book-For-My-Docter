@@ -1,0 +1,508 @@
+{
+ "title": "Atlas of Endoscopic Ultrasonography",
+ "title_vi": "Atlas Siêu âm nội soi (Tái bản lần thứ 2)",
+ "specialty": "Tiêu hóa – Siêu âm nội soi",
+ "pdf": "source_books/Atlas of Endoscopic Ultrasonography -- Frank G_ Gress, Thomas J_ Savides, Brenna Casey, Everson L_ -- 2, 2022 -- Wiley-Blackwell_1.pdf",
+ "total_pages": 301,
+ "glossaries": [
+  "glossaries/endosonography_vi_glossary.csv",
+  "glossaries/gastro_vi_glossary.csv",
+  "glossaries/hepatology_vi_glossary.csv"
+ ],
+ "extractor": "columns",
+ "profile": {},
+ "columns_cfg": {
+  "content_y": [
+   48,
+   728
+  ],
+  "first_y": [
+   48,
+   680
+  ],
+  "title_bottom": 215,
+  "styles": [
+   [
+    "^Frutiger[^|]*\\|26",
+    "chapnum"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|18",
+    "title"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|11\\.0",
+    "author"
+   ],
+   [
+    "^FrutigerLTStd-Bl?o?l?a?c?k?d?\\|10\\.5",
+    "h2"
+   ],
+   [
+    "^FrutigerLTStd-Black\\|10\\.0\\|006091",
+    "h2"
+   ],
+   [
+    "^FrutigerLTStd-Bold\\|(10\\.0|9\\.5)",
+    "h3"
+   ],
+   [
+    "^FrutigerLTStd-(Black|Light|LightItalic?|BoldItalic|Bold)\\|7\\.5",
+    "small"
+   ],
+   [
+    "^FrutigerLTStd-(Light|Bold|LightItalic?)\\|6",
+    "small"
+   ],
+   [
+    "^MeridienLTStd-[^|]*\\|(9\\.\\d|10\\.0)",
+    "body"
+   ],
+   [
+    "^MeridienLTStd-[^|]*\\|(7|8)",
+    "small"
+   ],
+   [
+    "^TimesLTStd",
+    "small"
+   ]
+  ],
+  "force_art": {
+   "137": [
+    [
+     66,
+     324,
+     570,
+     692
+    ]
+   ]
+  },
+  "breaks": {
+   "110": [
+    "TX Primary",
+    "T0 No evidence",
+    "T1 Tumor 1 cm",
+    "T2 Tumor",
+    "T3 Tumor",
+    "T4 Tumor",
+    "Metastatic lymph nodes are classified"
+   ]
+  }
+ },
+ "parts": [
+  [
+   15,
+   "Part 1 Normal EUS Anatomy"
+  ],
+  [
+   51,
+   "Part 2 Upper and Lower GI EUS"
+  ],
+  [
+   107,
+   "Part 3 Pancreatico-biliary"
+  ],
+  [
+   149,
+   "Part 4 How to Section"
+  ]
+ ],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Normal Human Anatomy",
+   "start_page": 17,
+   "end_page": 23,
+   "pages": 7
+  },
+  {
+   "chapter": 2,
+   "title": "Esophagus: Radial and Linear",
+   "start_page": 24,
+   "end_page": 27,
+   "pages": 4
+  },
+  {
+   "chapter": 3,
+   "title": "Normal Mediastinal Anatomy by EUS and EBUS",
+   "start_page": 28,
+   "end_page": 32,
+   "pages": 5
+  },
+  {
+   "chapter": 4,
+   "title": "Stomach: Radial and Linear",
+   "start_page": 33,
+   "end_page": 35,
+   "pages": 3
+  },
+  {
+   "chapter": 5,
+   "title": "Bile Duct: Radial and Linear",
+   "start_page": 36,
+   "end_page": 38,
+   "pages": 3
+  },
+  {
+   "chapter": 6,
+   "title": "EUS of the Normal Pancreas",
+   "start_page": 39,
+   "end_page": 43,
+   "pages": 5
+  },
+  {
+   "chapter": 7,
+   "title": "Liver, Spleen, and Kidneys: Radial and Linear",
+   "start_page": 44,
+   "end_page": 46,
+   "pages": 3
+  },
+  {
+   "chapter": 8,
+   "title": "Anatomy of the Anorectum: Radial and Linear",
+   "start_page": 47,
+   "end_page": 49,
+   "pages": 3
+  },
+  {
+   "chapter": 9,
+   "title": "Esophageal Cancer",
+   "start_page": 53,
+   "end_page": 59,
+   "pages": 7
+  },
+  {
+   "chapter": 10,
+   "title": "EUS for Achalasia",
+   "start_page": 60,
+   "end_page": 62,
+   "pages": 3
+  },
+  {
+   "chapter": 11,
+   "title": "Malignant Mediastinal Lesions",
+   "start_page": 63,
+   "end_page": 64,
+   "pages": 2
+  },
+  {
+   "chapter": 12,
+   "title": "Benign Mediastinal Lesions",
+   "start_page": 65,
+   "end_page": 66,
+   "pages": 2
+  },
+  {
+   "chapter": 13,
+   "title": "Gastric Cancer",
+   "start_page": 67,
+   "end_page": 71,
+   "pages": 5
+  },
+  {
+   "chapter": 14,
+   "title": "Gastric and Esophageal Subepithelial Masses",
+   "start_page": 72,
+   "end_page": 80,
+   "pages": 9
+  },
+  {
+   "chapter": 15,
+   "title": "Anorectal Neoplasia",
+   "start_page": 81,
+   "end_page": 85,
+   "pages": 5
+  },
+  {
+   "chapter": 16,
+   "title": "Anal Sphincter Disease: Fecal Incontinence and Fistulas",
+   "start_page": 86,
+   "end_page": 91,
+   "pages": 6
+  },
+  {
+   "chapter": 17,
+   "title": "Endometriosis",
+   "start_page": 92,
+   "end_page": 101,
+   "pages": 10
+  },
+  {
+   "chapter": 18,
+   "title": "Vascular Anomalies and Abnormalities",
+   "start_page": 102,
+   "end_page": 105,
+   "pages": 4
+  },
+  {
+   "chapter": 19,
+   "title": "Duodenal and Ampullary Neoplasia",
+   "start_page": 109,
+   "end_page": 111,
+   "pages": 3
+  },
+  {
+   "chapter": 20,
+   "title": "Biliary Tract Pathology",
+   "start_page": 112,
+   "end_page": 114,
+   "pages": 3
+  },
+  {
+   "chapter": 21,
+   "title": "Gallbladder Pathology",
+   "start_page": 115,
+   "end_page": 117,
+   "pages": 3
+  },
+  {
+   "chapter": 22,
+   "title": "Pancreatic Adenocarcinoma",
+   "start_page": 118,
+   "end_page": 121,
+   "pages": 4
+  },
+  {
+   "chapter": 23,
+   "title": "Pancreatic Malignancy (Non-adenocarcinoma)",
+   "start_page": 122,
+   "end_page": 126,
+   "pages": 5
+  },
+  {
+   "chapter": 24,
+   "title": "Autoimmune Pancreatitis",
+   "start_page": 127,
+   "end_page": 130,
+   "pages": 4
+  },
+  {
+   "chapter": 25,
+   "title": "Pancreatic Cystic Lesions: The Role of EUS",
+   "start_page": 131,
+   "end_page": 134,
+   "pages": 4
+  },
+  {
+   "chapter": 26,
+   "title": "Intraductal Papillary Mucinous Neoplasms: The Role of EUS",
+   "start_page": 135,
+   "end_page": 138,
+   "pages": 4
+  },
+  {
+   "chapter": 27,
+   "title": "Chronic Pancreatitis",
+   "start_page": 139,
+   "end_page": 143,
+   "pages": 5
+  },
+  {
+   "chapter": 28,
+   "title": "Liver Pathology",
+   "start_page": 144,
+   "end_page": 147,
+   "pages": 4
+  },
+  {
+   "chapter": 29,
+   "title": "How to Interpret EUS-FNA Cytology",
+   "start_page": 151,
+   "end_page": 159,
+   "pages": 9
+  },
+  {
+   "chapter": 30,
+   "title": "How to do Mediastinal FNA",
+   "start_page": 160,
+   "end_page": 163,
+   "pages": 4
+  },
+  {
+   "chapter": 31,
+   "title": "How to do Pancreatic Mass FNA",
+   "start_page": 164,
+   "end_page": 168,
+   "pages": 5
+  },
+  {
+   "chapter": 32,
+   "title": "How to do Pancreatic Cyst FNA",
+   "start_page": 169,
+   "end_page": 173,
+   "pages": 5
+  },
+  {
+   "chapter": 33,
+   "title": "How to do Pancreatic Pseudocyst Drainage",
+   "start_page": 174,
+   "end_page": 178,
+   "pages": 5
+  },
+  {
+   "chapter": 34,
+   "title": "How to do EUS-guided Pancreatic Cyst Chemoablation",
+   "start_page": 179,
+   "end_page": 186,
+   "pages": 8
+  },
+  {
+   "chapter": 35,
+   "title": "How to do Celiac Plexus Block",
+   "start_page": 187,
+   "end_page": 189,
+   "pages": 3
+  },
+  {
+   "chapter": 36,
+   "title": "How to Place Fiducials for Radiation Therapy",
+   "start_page": 190,
+   "end_page": 192,
+   "pages": 3
+  },
+  {
+   "chapter": 37,
+   "title": "How to Inject Chemotherapeutic Agents",
+   "start_page": 193,
+   "end_page": 195,
+   "pages": 3
+  },
+  {
+   "chapter": 38,
+   "title": "How to do EUS-guided Pelvic Abscess Drainage",
+   "start_page": 196,
+   "end_page": 199,
+   "pages": 4
+  },
+  {
+   "chapter": 39,
+   "title": "How to do Doppler Probe EUS for Bleeding",
+   "start_page": 200,
+   "end_page": 207,
+   "pages": 8
+  },
+  {
+   "chapter": 40,
+   "title": "How to do Endoscopic Ultrasound-guided Portal Pressure Gradient Measurement",
+   "start_page": 208,
+   "end_page": 210,
+   "pages": 3
+  },
+  {
+   "chapter": 41,
+   "title": "How to do Endoscopic Ultrasound-guided Liver Biopsy",
+   "start_page": 211,
+   "end_page": 215,
+   "pages": 5
+  },
+  {
+   "chapter": 42,
+   "title": "How to do EUS-guided Treatment of Gastric Varices",
+   "start_page": 216,
+   "end_page": 218,
+   "pages": 3
+  },
+  {
+   "chapter": 43,
+   "title": "How to do EUS-guided Arterial Embolization",
+   "start_page": 219,
+   "end_page": 222,
+   "pages": 4
+  },
+  {
+   "chapter": 44,
+   "title": "How to do EUS-guided Radiofrequency Ablation of Pancreatic Neuroendocrine Tumors",
+   "start_page": 223,
+   "end_page": 227,
+   "pages": 5
+  },
+  {
+   "chapter": 45,
+   "title": "How to do EUS Pancreatic Duct Access and Drainage",
+   "start_page": 228,
+   "end_page": 233,
+   "pages": 6
+  },
+  {
+   "chapter": 46,
+   "title": "How to do EUS Gallbladder Drainage",
+   "start_page": 234,
+   "end_page": 239,
+   "pages": 6
+  },
+  {
+   "chapter": 47,
+   "title": "How to do an EUS-guided Gastrojejunostomy",
+   "start_page": 240,
+   "end_page": 242,
+   "pages": 3
+  },
+  {
+   "chapter": 48,
+   "title": "How to do EUS Elastography",
+   "start_page": 243,
+   "end_page": 250,
+   "pages": 8
+  },
+  {
+   "chapter": 49,
+   "title": "How to do Contrast-enhanced EUS",
+   "start_page": 251,
+   "end_page": 261,
+   "pages": 11
+  },
+  {
+   "chapter": 50,
+   "title": "How to do EUS-guided Ablation of Pancreatic Neurendocrine Tumors",
+   "start_page": 262,
+   "end_page": 267,
+   "pages": 6
+  },
+  {
+   "chapter": 51,
+   "title": "How to do EUS-guided Needle Confocal Laser Endomicroscopy of Pancreatic Cysts",
+   "start_page": 268,
+   "end_page": 269,
+   "pages": 2
+  },
+  {
+   "chapter": 52,
+   "title": "How to use ex vivo Models in Teaching Therapeutic Endoscopic Ultrasound",
+   "start_page": 270,
+   "end_page": 278,
+   "pages": 9
+  },
+  {
+   "chapter": 53,
+   "title": "How to do Endoscopic Necrosectomy",
+   "start_page": 279,
+   "end_page": 283,
+   "pages": 5
+  },
+  {
+   "chapter": 54,
+   "title": "How to Perform Pancreatic Mass Fine Needle Biopsy",
+   "start_page": 284,
+   "end_page": 287,
+   "pages": 4
+  },
+  {
+   "chapter": 55,
+   "title": "How to Perform Endoscopic Ultrasound-directed Transgastric Endoscopic Retrograde Cholangiopancreatography (EDGE)",
+   "start_page": 288,
+   "end_page": 291,
+   "pages": 4
+  }
+ ],
+ "front": {
+  "Lời nói đầu": [
+   13,
+   13
+  ]
+ },
+ "index": [
+  292,
+  300
+ ],
+ "title_en": "Atlas of Endoscopic Ultrasonography, Second Edition"
+}

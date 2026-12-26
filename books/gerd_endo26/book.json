@@ -1,0 +1,112 @@
+{
+ "title": "Endoscopic Therapy for Gastroesophageal Reflux Disease ",
+ "title_vi": "Điều trị nội soi bệnh trào ngược dạ dày – thực quản (2026)",
+ "specialty": "Tiêu hóa – Nội soi can thiệp",
+ "pdf": "source_books/ALGrawany_Endoscopic_Therapy_for_Gastroesophageal_Reflux_Disease.pdf",
+ "total_pages": 106,
+ "glossaries": [
+  "glossaries/endosonography_vi_glossary.csv",
+  "glossaries/gastro_vi_glossary.csv",
+  "glossaries/hepatology_vi_glossary.csv"
+ ],
+ "extractor": "columns",
+ "profile": {},
+ "columns_cfg": {
+  "columns": 1,
+  "content_y": [
+   50,
+   640
+  ],
+  "first_y": [
+   50,
+   605
+  ],
+  "affil": 535,
+  "title_bottom": 150,
+  "styles": [
+   [
+    "^TimesLTStd-Bold\\|(1[4-9])",
+    "title"
+   ],
+   [
+    "^TimesLTStd-BoldItalic\\|12",
+    "h3"
+   ],
+   [
+    "^TimesLTStd-Bold\\|12",
+    "h2"
+   ],
+   [
+    "^TimesLTStd-Bold\\|10",
+    "h4"
+   ],
+   [
+    "^(TimesLTStd|TimesNewRomanPS)[^|]*\\|(9\\.[3-9]|10\\.0)\\|",
+    "body"
+   ],
+   [
+    "^(TimesLTStd|TimesNewRomanPS)[^|]*\\|(7\\.5|8\\.\\d)\\|",
+    "small"
+   ]
+  ]
+ },
+ "parts": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Epidemiology and Pathophysiology of Gastroesophageal Reflux Disease",
+   "start_page": 8,
+   "end_page": 21,
+   "pages": 14
+  },
+  {
+   "chapter": 2,
+   "title": "Endoscopic Fundoplication for Gastroesophageal Reflux Disease",
+   "start_page": 22,
+   "end_page": 40,
+   "pages": 19
+  },
+  {
+   "chapter": 3,
+   "title": "Endoscopic Injection Therapy for GERD",
+   "start_page": 41,
+   "end_page": 55,
+   "pages": 15
+  },
+  {
+   "chapter": 4,
+   "title": "Anti-reflux Mucosal Resection (ARMS)",
+   "start_page": 56,
+   "end_page": 65,
+   "pages": 10
+  },
+  {
+   "chapter": 5,
+   "title": "Stretta Radiofrequency Treatment",
+   "start_page": 66,
+   "end_page": 76,
+   "pages": 11
+  },
+  {
+   "chapter": 6,
+   "title": "Peroral Endoscopic Cardial Constriction (PECC)",
+   "start_page": 77,
+   "end_page": 86,
+   "pages": 10
+  },
+  {
+   "chapter": 7,
+   "title": "Evaluation of Endoscopic Treatment for GERD",
+   "start_page": 87,
+   "end_page": 106,
+   "pages": 20
+  }
+ ],
+ "front": {
+  "Lời nói đầu": [
+   5,
+   6
+  ]
+ },
+ "title_en": "Endoscopic Therapy for Gastroesophageal Reflux Disease"
+}
