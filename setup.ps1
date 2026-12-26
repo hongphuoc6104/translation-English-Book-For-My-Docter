@@ -27,7 +27,7 @@ function Test-Libraries {
 Set-Location -LiteralPath $Root
 Write-Host "Folder: $Root"
 if (-not [Environment]::Is64BitOperatingSystem) { Stop-Setup '64-bit Windows is required.' }
-if ($Root.Length -gt 80) { Stop-Setup 'The folder path is too long. Move the project to a short folder such as C:\medbooks and run setup again.' }
+if ($Root.Length -gt 110) { Stop-Setup 'The folder path is too long. Move the project to a short folder such as C:\medbooks and run setup again.' }
 if ($Root -match 'OneDrive') { Write-Host 'WARNING: this folder is synced by OneDrive. C:\medbooks is safer and faster.' }
 
 Write-Host '[1/6] uv (Python installer)'

@@ -20,7 +20,7 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: "medical books"
       - name: First-time setup
@@ -45,7 +45,7 @@ jobs:
         run: |
           $env:MPT_CHROME = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
           .venv/bin/python mpt.py doctor --keep
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: selftest-windows
           path: medical books/output/_selftest/*.pdf
@@ -53,6 +53,6 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: pipx install uv
       - run: bash .claude/skills/medical-pdf-translate/scripts/setup_env.sh
