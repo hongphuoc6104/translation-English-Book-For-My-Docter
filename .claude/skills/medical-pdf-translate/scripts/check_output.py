@@ -57,7 +57,7 @@ def check_book(path, chapter_pages, workers):
             if words and str(i - front + 1) not in words:
                 bad.append(f"page {i + 1}: footer {words[-1]} instead of {i - front + 1}")
         for lv, title, page in d.get_toc():
-            if lv == 2 and len(title) > 1 and flat(title)[:25] not in flat(texts[page - 1]):
+            if lv == 2 and len(title) > 1 and flat(re.sub(r'^Chương \d+\. ', '', title))[:25] not in flat(texts[page - 1]):
                 bad.append(f"bookmark on wrong page {page}: {title[:50]}")
         n = 0
         for i in range(front):
