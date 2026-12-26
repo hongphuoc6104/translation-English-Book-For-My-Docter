@@ -11,7 +11,7 @@ import pymupdf
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import book_glossaries, book_pdf, job_dir as get_job_dir, load_book, load_glossary, match_glossary, read_json, strip_tags, write_json
+from common import WORDS_PATH, book_glossaries, book_pdf, job_dir as get_job_dir, load_book, load_glossary, match_glossary, read_json, strip_tags, write_json
 from figure_regions import region_labels
 from prepare_job import find_new_terms, line_html, ocr_labels, should_skip
 
@@ -38,8 +38,7 @@ class Joiner:
     def __init__(self, text: str, force=()):
         self.force = set(force)
         self.doc = Counter(w.lower() for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", re.sub(r"-\s*\n\S*", " ", text)))
-        p = Path("/usr/share/dict/words")
-        self.dic = {w.strip().lower() for w in p.read_text(encoding="utf-8").splitlines()} if p.exists() else set()
+        self.dic = {w.strip().lower() for w in WORDS_PATH.read_text(encoding="utf-8").splitlines()}
         self.log = []
 
     def known(self, w):

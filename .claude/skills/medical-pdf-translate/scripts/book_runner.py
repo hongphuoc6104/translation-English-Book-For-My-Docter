@@ -4,10 +4,11 @@ import re
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import JOBS_DIR, OUTPUT_DIR, ROOT, SCRIPTS_DIR, job_dir, load_book, read_json, strip_tags
+from common import JOBS_DIR, OUTPUT_DIR, ROOT, SCRIPTS_DIR, job_dir, load_book, pool_size, read_json, save_pdf, strip_tags
 
 PY = sys.executable
 
@@ -48,7 +49,7 @@ def log(book, msg: str):
 
 
 def step(book, name: str, cmd: list[str]) -> bool:
-    res = subprocess.run(cmd, cwd=ROOT, text=True, capture_output=True)
+    res = subprocess.run(cmd, cwd=ROOT, text=True, encoding="utf-8", errors="replace", capture_output=True)
     tail = (res.stdout + res.stderr).strip().splitlines()[-3:]
     log(book, f"  [{name}] rc={res.returncode} {' | '.join(tail)[:600]}")
     return res.returncode == 0
@@ -68,39 +69,21 @@ def cmd_status(book, args):
     print(f"\n{counts}  —  {done_pages}/{total} trang nguồn đã xong")
 
 
-def cmd_run(book, args):
-    S = SCRIPTS_DIR
-    for n in select(book, args.chapters):
-        st, _ = chapter_state(book, n)
-        if st == "DONE" and not args.force:
-            continue
-        job = f"ch_{n:02d}"
-        jd = job_dir(book, job)
-        log(book, f"Ch {n:02d} ({st}) start")
-        if args.force or not (jd / "structure.json").exists():
-            if not step(book, "prepare", [PY, str(S / ("prepare_columns.py" if book.get("extractor") == "columns" else "prepare_job.py")), "--book", book["id"], "--chapter", str(n)]
-                        + (["--force"] if args.force else [])):
-                continue
-        (jd / "qa_report.json").unlink(missing_ok=True)
-        tcmd = [PY, str(S / "translate_chunks.py"), "--book", book["id"], "--job", job, "--workers", str(args.workers)]
-        if args.model:
-            tcmd += ["--model", args.model]
-        if args.fallback is not None:
-            tcmd += ["--fallback", args.fallback]
-        if not step(book, "translate", tcmd):
-            log(book, f"Ch {n:02d} translate incomplete — re-run later to finish the remaining chunks")
-            continue
-        if step(book, "build", [PY, str(S / "build_job.py"), "--book", book["id"], "--job", job]):
-            log(book, f"Ch {n:02d} DONE → {jd / 'output.vi.pdf'}")
-        else:
-            log(book, f"Ch {n:02d} build FAILED — see {jd / 'qa_report.json'}")
-    cmd_status(book, args)
+def cmd_prepare(book, args):
+    script = "prepare_columns.py" if book.get("extractor") == "columns" else "prepare_job.py"
+    nums = [n for n in select(book, args.chapters) if args.force or not (job_dir(book, f"ch_{n:02d}") / "structure.json").exists()]
+    with ThreadPoolExecutor(pool_size(min(args.workers, 3))) as ex:
+        ok = list(ex.map(lambda n: step(book, f"prepare ch_{n:02d}", [
+            PY, str(SCRIPTS_DIR / script), "--book", book["id"], "--chapter", str(n)] + (["--force"] if args.force else [])), nums))
+    failed = [n for n, r in zip(nums, ok) if not r]
+    log(book, f"Prepared {len(nums) - len(failed)}/{len(nums)} chapters" + (f"; FAILED: {failed}" if failed else ""))
+    if failed:
+        raise SystemExit(1)
 
 
 def cmd_build(book, args):
-    from concurrent.futures import ThreadPoolExecutor
     nums = [n for n in select(book, args.chapters) if (job_dir(book, f"ch_{n:02d}") / "structure.json").exists()]
-    with ThreadPoolExecutor(min(args.workers, 6)) as ex:
+    with ThreadPoolExecutor(pool_size(min(args.workers, 6))) as ex:
         ok = list(ex.map(lambda n: step(book, f"build ch_{n:02d}", [
             PY, str(SCRIPTS_DIR / "build_job.py"), "--book", book["id"], "--job", f"ch_{n:02d}"]), nums))
     failed = [n for n, r in zip(nums, ok) if not r]
@@ -199,25 +182,22 @@ def cmd_merge(book, args):
     if front:
         merged.set_page_labels([{"startpage": 0, "style": "r", "firstpagenum": 1}, {"startpage": front, "style": "D", "firstpagenum": 1}])
     merged.set_metadata({"title": book.get("title_vi", book["title"])})
-    out.parent.mkdir(parents=True, exist_ok=True)
-    merged.save(out, garbage=4, deflate=True)
+    save_pdf(merged, out, garbage=4, deflate=True)
     missing = [n for n in select(book, args.chapters) if n not in done]
     print(f"MERGED {len(done)} chapters ({len(merged)} pages, {front} front, {len(links)} links) -> {out}" + (f"; not yet done: {missing}" if missing else ""))
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["status", "run", "build", "merge"])
+    ap.add_argument("cmd", choices=["status", "prepare", "build", "merge"])
     ap.add_argument("--book", default=None)
     ap.add_argument("--chapters", default=None, help="e.g. 1-5,9")
     ap.add_argument("--workers", type=int, default=8)
-    ap.add_argument("--model", default=None)
-    ap.add_argument("--fallback", default=None)
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
     book = load_book(args.book)
-    {"status": cmd_status, "run": cmd_run, "build": cmd_build, "merge": cmd_merge}[args.cmd](book, args)
+    {"status": cmd_status, "prepare": cmd_prepare, "build": cmd_build, "merge": cmd_merge}[args.cmd](book, args)
 
 
 if __name__ == "__main__":

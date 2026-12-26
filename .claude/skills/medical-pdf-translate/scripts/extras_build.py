@@ -2,7 +2,6 @@
 import html
 import re
 from bisect import bisect_left, bisect_right
-import subprocess
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -11,7 +10,7 @@ import pymupdf
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_job import load_translations
-from common import CSS_PATH, find_chrome, find_font_dir, job_dir, read_json, strip_tags, write_json
+from common import html_to_pdf, job_dir, print_css, read_json, strip_tags, write_json
 from extras_extract import norm
 
 GOTO = "http://p.invalid/"
@@ -318,7 +317,7 @@ def roman(n):
 
 
 def doc_html(body):
-    css = CSS_PATH.read_text(encoding="utf-8").replace("{{FONT_DIR}}", str(find_font_dir()))
+    css = print_css()
     return f'<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><style>{css}{CSS_EXTRA}</style></head><body>{body}</body></html>'
 
 
@@ -327,10 +326,7 @@ def print_pdf(jd, name, body, ids, roman_pages=True):
     h, p = jd / f"{name}.html", jd / f"{name}.pdf"
     page = doc_html(body)
     h.write_text(page if roman_pages else page.replace("counter(page, lower-roman)", "counter(page)"), encoding="utf-8")
-    r = subprocess.run([find_chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--no-pdf-header-footer",
-                        "--allow-file-access-from-files", f"--print-to-pdf={p}", f"file://{h}"], text=True, capture_output=True, timeout=600)
-    if r.returncode:
-        raise SystemExit(r.stderr[-800:])
+    html_to_pdf(h, p, 600)
     doc = pymupdf.open(p)
     pages, extra = {}, []
     for pg in reversed(doc):

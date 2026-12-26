@@ -8,7 +8,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import job_dir, load_book, read_json  # noqa: E402
+from common import job_dir, load_book, read_json
 
 
 def tokens(texts) -> Counter:

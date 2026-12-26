@@ -1,10 +1,13 @@
 {
+  "env": {
+    "PYTHONUTF8": "1"
+  },
   "permissions": {
     "allow": [
-      "Bash(.venv/bin/python .claude/skills/medical-pdf-translate/scripts/*)",
+      "Bash(.venv/bin/python mpt.py *)",
+      "PowerShell(.venv/bin/python mpt.py *)",
       "Bash(bash .claude/skills/medical-pdf-translate/scripts/setup_env.sh)",
-      "Bash(agy usage)",
-      "Bash(agy models)"
+      "PowerShell(.\\setup.ps1)"
     ]
   }
 }

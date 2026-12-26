@@ -3,7 +3,6 @@ import argparse
 import bisect
 import html
 import re
-import subprocess
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -13,7 +12,7 @@ import pymupdf
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prepare_columns as pc
 from book_runner import chapter_state, stamp_number, vi_title
-from common import CSS_PATH, OUTPUT_DIR, book_glossaries, book_pdf, find_chrome, find_font_dir, job_dir, load_book, load_glossary, match_glossary, read_json, strip_tags, write_json
+from common import OUTPUT_DIR, book_glossaries, book_pdf, html_to_pdf, job_dir, load_book, load_glossary, match_glossary, print_css, read_json, save_pdf, strip_tags, write_json
 
 REFS = re.compile(r"(?:^|[,;:.]?\s+)((?:\d{1,3}(?:\.?e\d+)?[ftb]*(?:\s*[–-]\s*\d{1,3}(?:\.?e\d+)?[ftb]*)?)(?:\s*,\s*(?:\d{1,3}(?:\.?e\d+)?[ftb]*(?:\s*[–-]\s*\d{1,3}(?:\.?e\d+)?[ftb]*)?))*)\s*[,.]?\s*$")
 
@@ -168,13 +167,12 @@ def dest(ref, pages):
 def chrome(html_text, out):
     tmp = out.with_suffix(".html")
     tmp.write_text(html_text, encoding="utf-8")
-    subprocess.run([find_chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--no-pdf-header-footer", "--allow-file-access-from-files", f"--print-to-pdf={out}", f"file://{tmp}"],
-                   check=True, capture_output=True, timeout=600)
+    html_to_pdf(tmp, out, 600)
     return pymupdf.open(out)
 
 
 def page_shell(body, extra=""):
-    css = CSS_PATH.read_text(encoding="utf-8").replace("{{FONT_DIR}}", str(find_font_dir()))
+    css = print_css()
     return f'<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><style>{css}\n{extra}</style></head><body>{body}</body></html>'
 
 
@@ -290,7 +288,7 @@ def cmd_merge(book):
     merged.set_metadata({"title": book["title_vi"]})
     out = OUTPUT_DIR / book["id"] / f"{book['id']}.vi.pdf"
     out.parent.mkdir(parents=True, exist_ok=True)
-    merged.save(out, garbage=4, deflate=True)
+    save_pdf(merged, out, garbage=4, deflate=True)
     print(f"MERGED {len(done)}/{len(chs)} chapters, {len(merged)} pages, {len(links)} links, {out.stat().st_size / 1e6:.0f} MB -> {out}")
 
 

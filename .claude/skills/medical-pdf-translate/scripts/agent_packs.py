@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import JOBS_DIR, ROOT, SCRIPTS_DIR, book_glossaries, load_book, load_glossary, match_glossary, read_json, write_json
+from common import JOBS_DIR, ROOT, SCRIPTS_DIR, book_glossaries, load_book, load_glossary, match_glossary, pool_size, read_json, write_json
 import review_job as rj
 import structure_tables as st
 import translate_chunks as tc
@@ -107,7 +107,7 @@ def collect_tables(book, taken):
 def render(stage, items, gloss):
     if stage == "tables":
         data = "\n".join(json.dumps({k: t[k] for k in ("key", "caption", "rules", "segments")}, ensure_ascii=False, separators=(",", ":")) for t in items)
-        return st.PROMPT.format(data=data).replace("Do NOT use tools, do NOT read or write files; answer with text only.", "Work out the grid yourself.")
+        return st.PROMPT.format(data=data)
     lines, last = [], None
     if stage == "translate":
         lines += ["GLOSSARY"] + [f"{k} = {v}" for k, v in match_glossary("\n".join(e["text"] for e in items), gloss).items()] + [""]
@@ -269,7 +269,7 @@ def status(book):
 
 
 def run(script, *args):
-    r = subprocess.run([sys.executable, str(SCRIPTS_DIR / script), *args], cwd=ROOT, text=True, capture_output=True)
+    r = subprocess.run([sys.executable, str(SCRIPTS_DIR / script), *args], cwd=ROOT, text=True, encoding="utf-8", errors="replace", capture_output=True)
     tail = (r.stdout + r.stderr).strip().splitlines()[-1:] or [""]
     print(script, *args, f"rc={r.returncode}", tail[0][:200], flush=True)
     return r.returncode == 0
@@ -288,7 +288,7 @@ def reprepare(book):
         if run("prepare_columns.py", "--book", book["id"], "--chapter", str(x[0])):
             write_json(x[1] / "tables_used.json", x[2])
 
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(pool_size(3)) as ex:
         list(ex.map(one, todo))
     fill(book)
 
@@ -303,7 +303,7 @@ def finish(book):
             return True
         return run("build_job.py", "--book", book["id"], "--job", jd.name)
 
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(pool_size(3)) as ex:
         ok = list(ex.map(one, ready))
     if (JOBS_DIR / book["id"] / "front" / "structure.json").exists():
         run("build_job.py", "--book", book["id"], "--job", "front")

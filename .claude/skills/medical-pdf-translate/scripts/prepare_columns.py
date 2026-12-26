@@ -4,6 +4,7 @@ import hashlib
 import html
 import json
 import re
+import shutil
 import subprocess
 import sys
 import unicodedata
@@ -1435,6 +1436,16 @@ def squeeze(t):
     return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", clean_keep(t)).lower())
 
 
+def plain_pages(pdf, pages):
+    if shutil.which("pdftotext"):
+        r = subprocess.run(["pdftotext", "-raw", "-enc", "UTF-8", "-f", str(pages[0]), "-l", str(pages[-1]), str(pdf), "-"],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode == 0:
+            return r.stdout.split("\f")
+    with pymupdf.open(pdf) as doc:
+        return [doc[p - 1].get_text("text") for p in range(pages[0], pages[-1] + 1)]
+
+
 def lost_lines(book, pages, blocks, ex):
     parts = []
     for b in blocks:
@@ -1443,7 +1454,7 @@ def lost_lines(book, pages, blocks, ex):
         else:
             parts.append(b.get("text", ""))
     have = squeeze(" ".join(html.unescape(strip_tags(t)) for t in parts)) + "|" + "|".join(squeeze(r[1]) for c in ex.cache.values() for r in c["rows"])
-    txt = subprocess.run(["pdftotext", "-raw", "-f", str(pages[0]), "-l", str(pages[-1]), str(book_pdf(book)), "-"], capture_output=True, text=True).stdout.split("\f")
+    txt = plain_pages(book_pdf(book), pages)
     lost, n, rep = [], 0, Counter()
     for p, t in zip(pages, txt):
         rep.update({re.sub(r"\d", "", ln).strip() for ln in t.split("\n")})

@@ -5,6 +5,8 @@ Read the matching row when a problem shows up or before changing a script. "Hand
 ## Completeness
 | Symptom | Cause | What to do |
 |---|---|---|
+| A body paragraph stays in English although QA says OK | It contains "et al" and was taken for a reference | Tightened in `is_citation` (`prepare_columns.py`); still search the output for long English passages |
+| A short heading in capitals (TIMING, TUMORS) stays in English | Up to 6 capitals look like an abbreviation | Add the word to `SHORT_WORDS` in `prepare_job.py`, prepare again |
 | Book looks finished but has no contents, prefaces, contributors or index | Chapters come from the PDF outline; the rest is not a chapter | Set `extras` in `book.json` (SKILL.md section 5). Never report a book complete without it |
 | Text ends in `[…]` in wide tables | The source PDF itself is cut off at the right edge (about 15 tables) | Cannot be recovered from this PDF. Do not guess. Tell the user; only a complete EPUB/PDF restores it |
 | Numbers look inconsistent (p. 90: 4.57% with range 4.91–4.96%) | Error in the original | Keep as printed, tell the user |
@@ -39,8 +41,7 @@ change, look at all figures again.
 ## Translation
 | Symptom | What to do |
 |---|---|
-| `agy` fails at once or asks for sign-in | The user must sign in; do not do it for them. Continue with `--engine list` or `bundles.py` and subagents |
-| Subagent stopped or app closed midway | Finished files are kept. Merge them, make new bundles, only the rest is redone |
+| Subagent stopped or app closed midway | Finished files are kept. Merge them, `agent_packs make` again, only the rest is redone |
 | Same term translated two ways between chapters | Add it to the glossary first, then correct the affected `_vi.json` and `tasks/tm.json` together, otherwise prefill brings the old wording back |
 | "acinus" became "nang gan" (means hepatic cyst) | In the glossary: keep "acinus" |
 | Sentences broken across pages or columns | Handled by `prepare_job.py`; `audit_source.py` checks for lost words |
@@ -51,11 +52,20 @@ change, look at all figures again.
 ## Layout and merge
 | Symptom | What to do |
 |---|---|
-| User wants another font size | Edit `resources/print_template.css`, `book_runner.py build`, `merge`, `check_output.py`. Body is 12pt; references 8.2pt and tables with 7 or more columns 7.4pt stay small so they fit |
+| User wants another font size | Edit `resources/print_template.css`, then `book_runner build`, merge, `check_output`. Body is 12pt; references 8.2pt and tables with 7 or more columns 7.4pt stay small so they fit |
 | Bullets missing in lists outside boxes | Handled in `print_template.css`. After any CSS change compare character counts of the old and new PDFs and look at each kind of difference; repeated table headers at page breaks are normal |
 | Contents or index point to wrong pages | Chapters were rebuilt after the last merge: merge again. Page numbers come from `anchors.json` |
 | Index page off by one | Expected for some terms: the index follows the original's page, located by block. About 91% exact or ±1 in a sample of 441 |
 | Merge takes minutes | Look-ups must stay binary search (`Locator`); a linear scan took over 110 s instead of 30 s |
+
+## Windows
+| Symptom | What to do |
+|---|---|
+| `DLL load failed` for onnxruntime, cv2 or pymupdf | Visual C++ runtime missing: run `setup.ps1` again and let the user accept the Windows prompt |
+| `.venv/bin/python` not found although `.venv` exists | The project folder was moved or copied: delete `.venv` and run `setup.ps1` again |
+| `… is open in another program` | The PDF is open in a viewer: close it and repeat the command |
+| Builds are slow or files disappear | Folder synced by OneDrive or scanned by an antivirus: move the project to `C:\medbooks` |
+| Vietnamese shown as `?` in the terminal | Display only; files are UTF-8. Start scripts through `mpt.py`, which turns on UTF-8 |
 
 ## Reporting to the user
 - Say what was checked and what was not. "Nothing lost" was claimed too early twice (damaged figures, missing front matter).

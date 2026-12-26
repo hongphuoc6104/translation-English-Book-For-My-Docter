@@ -27,3 +27,4 @@ storage_state.json
 .nblm/
 .notebooklm.json
 .agents/
+books/_selftest/

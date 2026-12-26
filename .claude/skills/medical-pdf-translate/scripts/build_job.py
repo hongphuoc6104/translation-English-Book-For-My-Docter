@@ -4,7 +4,6 @@ import html
 import json
 import re
 import shutil
-import subprocess
 import sys
 import time
 from pathlib import Path
@@ -16,12 +15,12 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from figure_regions import render_regions
 from common import (
-    BOOKS_DIR, CSS_PATH, VI_DIACRITICS, book_glossaries, find_chrome, find_font_dir, font_path,
-    job_dir as get_job_dir, load_book, load_glossary, read_json, strip_tags, write_json,
+    BOOKS_DIR, FONTS_DIR, VI_DIACRITICS, book_glossaries, font_path, html_to_pdf,
+    job_dir as get_job_dir, load_book, load_glossary, print_css, read_json, replace_file, strip_tags, write_json,
 )
 
-FALLBACK_FONTS = ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/Library/Fonts/Arial Unicode.ttf",
-                  "/System/Library/Fonts/Supplemental/Arial Unicode.ttf"]
+FALLBACK_FONTS = [str(FONTS_DIR / "DejaVuSans.ttf"), "/Library/Fonts/Arial Unicode.ttf",
+                  "/System/Library/Fonts/Supplemental/Arial Unicode.ttf", "C:/Windows/Fonts/seguisym.ttf"]
 FORBIDDEN_PATTERNS = [
     r"bản dịch mẫu", r"bản mẫu", r"\brun\s+[abc]\b", r"còn tiếp ở trang", r"tiếp tục ở trang",
     r"ghi chú của (?:ai|dịch giả|người dịch)", r"đã dịch nhãn", r"dưới đây là bản dịch",
@@ -536,7 +535,7 @@ def slim(path: Path) -> Path:
 
 
 def render_html(blocks, tmap, jd: Path, title: str) -> str:
-    css = CSS_PATH.read_text(encoding="utf-8").replace("{{FONT_DIR}}", str(find_font_dir()))
+    css = print_css()
     img_dir = jd / "images_vi"
     out = []
     open_box = None
@@ -641,7 +640,7 @@ def collect_anchors(jd, pdf_path):
     tmp = pdf_path.with_suffix(".tmp.pdf")
     doc.save(tmp, garbage=3, deflate=True)
     doc.close()
-    tmp.replace(pdf_path)
+    replace_file(tmp, pdf_path)
     write_json(jd / "anchors.json", found)
     return found
 
@@ -660,7 +659,7 @@ def add_outline(pdf_path, blocks, tmap, found):
     tmp = pdf_path.with_suffix(".tmp.pdf")
     doc.save(tmp, garbage=3, deflate=True)
     doc.close()
-    tmp.replace(pdf_path)
+    replace_file(tmp, pdf_path)
 
 
 def table_html(b, t, caption=None, img_dir=None) -> str:
@@ -752,12 +751,7 @@ def main():
     for attempt in range(3 if any(b["type"] == "toc" for b in blocks) else 1):
         before = read_json(jd / "anchors.json", {})
         html_path.write_text(render_html(blocks, tmap, jd, title), encoding="utf-8")
-        res = subprocess.run([find_chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--no-pdf-header-footer",
-                              "--allow-file-access-from-files", f"--print-to-pdf={pdf_path}", f"file://{html_path}"],
-                             text=True, capture_output=True, timeout=900)
-        if res.returncode != 0 or not pdf_path.exists():
-            print("CHROME FAILED:", res.stderr[-1500:])
-            raise SystemExit(1)
+        html_to_pdf(html_path, pdf_path)
         found = collect_anchors(jd, pdf_path)
         if {k: v[0] for k, v in before.items()} == {k: v[0] for k, v in found.items()}:
             break

@@ -1,0 +1,58 @@
+name: setup
+
+on:
+  push:
+    paths:
+      - "**.py"
+      - "**.sh"
+      - "**.css"
+      - setup.ps1
+      - setup.cmd
+      - requirements.txt
+      - .github/workflows/setup.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: "medical books"
+      - name: First-time setup
+        shell: cmd
+        working-directory: "medical books"
+        run: setup.cmd
+      - name: Setup again on an installed copy
+        shell: powershell
+        working-directory: "medical books"
+        run: .\setup.ps1 -SkipTest
+      - name: Launcher from PowerShell 5.1
+        shell: powershell
+        working-directory: "medical books"
+        run: .venv/bin/python mpt.py doctor
+      - name: Launcher from Git Bash
+        shell: bash
+        working-directory: "medical books"
+        run: .venv/bin/python mpt.py doctor
+      - name: Microsoft Edge as the only browser
+        shell: powershell
+        working-directory: "medical books"
+        run: |
+          $env:MPT_CHROME = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
+          .venv/bin/python mpt.py doctor --keep
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selftest-windows
+          path: medical books/output/_selftest/*.pdf
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pipx install uv
+      - run: bash .claude/skills/medical-pdf-translate/scripts/setup_env.sh
