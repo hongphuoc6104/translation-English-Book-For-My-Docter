@@ -11,4 +11,4 @@
 - Books: source PDFs in `source_books/`, settings in `books/<id>/book.json`, work in `jobs/`, results in `output/<id>/<id>.vi.pdf`.
 - `source_books/`, `jobs/`, `output/` and every PDF are git-ignored: copyrighted content, never commit, upload or publish it.
 - Glossaries: `glossaries/*_vi_glossary.csv` (gastro, hepatology, endosonography, cardiology).
-- Not used by the skill: `scripts/`, `prompts/`, `benchmark/` (first experiments) and `scripts/techbook/` (technical books).
+- Not used by the skill: `scripts/` and `prompts/` (first experiments; their sample data in `benchmark/` is local only) and `scripts/techbook/` (technical books).

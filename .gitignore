@@ -28,3 +28,8 @@ storage_state.json
 .notebooklm.json
 .agents/
 books/_selftest/
+
+benchmark/
+glossaries/sample_20pages_text.txt
+glossaries/book_extracted_terms.json
+scripts/build_retypeset_html.py
